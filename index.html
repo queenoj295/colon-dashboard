@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>콜론 비서실</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="콜론 비서실">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f7f0e3">
+<meta name="color-scheme" content="light">
+<meta name="description" content="오정민 님의 일을 한눈에 — 채용·입시, 택배·체험단, 여행, 블로그, 포인트, 확인 대기">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --bg:#f7f0e3; --bg2:#f1e6d2; --card:#fffcf5; --card2:#fdf7ec;
+  --ink:#3c3227; --ink2:#6d5d4a; --ink3:#8d7c66; --line:#e7d9c1; --line2:#f0e5d1;
+  --terra:#c4714a; --terra-d:#a4492a; --sage:#7c9a76; --sage-d:#4f6b35;
+  --sky:#7fa5c4; --sky-d:#356b86; --honey:#d9a441; --honey-d:#8a5a2b; --hot:#c0533a; --hot-d:#9c4230;
+  --shadow:0 8px 24px rgba(126,98,62,.10), 0 2px 6px rgba(126,98,62,.06);
+  --shadow-s:0 2px 8px rgba(126,98,62,.08);
+  --r:18px;
+}
+*{box-sizing:border-box}
+:root{color-scheme:light}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink); background:var(--bg);
+  background-image:radial-gradient(1100px 520px at 18% -12%, #fff9ec 0%, rgba(255,249,236,0) 62%),
+                   radial-gradient(900px 480px at 92% 6%, #f6e7cd 0%, rgba(246,231,205,0) 58%);
+  font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR",
+              "Malgun Gothic", system-ui, sans-serif;
+  font-size:15px; line-height:1.55;
+  padding-top:env(safe-area-inset-top);
+  padding-bottom:env(safe-area-inset-bottom);
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+.wrap{width:100%; max-width:1120px; margin:0 auto; padding:0 16px}
+.app{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+
+/* ── 상단 바 ───────────────────────────── */
+.topbar{
+  position:sticky; top:0; z-index:50;
+  padding-top:env(safe-area-inset-top);
+  background:linear-gradient(#fbf5e9 72%, rgba(251,245,233,.86));
+  backdrop-filter:saturate(1.2) blur(10px); -webkit-backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 16px}
+.brand{display:flex; align-items:center; gap:11px; min-width:0}
+.logo{
+  width:44px; height:44px; flex:0 0 44px; border-radius:14px;
+  background:linear-gradient(160deg,#fff7e6,#f0dcbc);
+  border:1px solid #e6d3b3; box-shadow:inset 0 1px 0 #fffdf7, var(--shadow-s);
+  display:flex; align-items:center; justify-content:center;
+}
+.logo span{font-size:24px; font-weight:800; color:#6e4e33; letter-spacing:-1px; transform:translateY(-1px)}
+.brand-txt h1{margin:0; font-size:17px; letter-spacing:-.3px}
+.brand-txt p{margin:0; font-size:11.5px; color:var(--ink3)}
+.today{font-size:12px; color:var(--ink2); background:#fffdf7; border:1px solid var(--line);
+  padding:6px 11px; border-radius:999px; white-space:nowrap}
+.today .dot{display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--terra); margin-right:6px; vertical-align:1px}
+
+/* ── 히어로 ───────────────────────────── */
+.top-grid{display:grid; gap:14px; margin-top:6px}
+.top-grid > *{min-width:0}
+.hero{margin:0}
+@media (min-width:940px){
+  .top-grid{grid-template-columns:minmax(0,1fr) 330px; align-items:start}
+  .urgent-wrap{margin-top:0}
+  .urgent-wrap .sec-head{margin:2px 2px 8px}
+  .top-grid .urgent-row{grid-auto-flow:row; grid-auto-columns:auto; overflow-y:auto; overflow-x:hidden; padding-bottom:0; max-height:calc(100vh - 220px); padding-right:3px}
+  .top-grid .legend{flex-wrap:wrap; overflow:visible; padding-left:2px}
+  .top-grid .legend-hint{display:none}
+}
+.hero-frame{
+  border-radius:22px; overflow:hidden; border:1px solid var(--line);
+  background:linear-gradient(180deg,#fdf8ee,#f7eedd); box-shadow:var(--shadow);
+}
+.room{display:block; width:100%; height:auto}
+.legend{display:flex; gap:8px; align-items:center; overflow-x:auto; padding:10px 2px 2px; scrollbar-width:none}
+.legend::-webkit-scrollbar{display:none}
+.legend-hint{font-size:11.5px; color:var(--ink3); white-space:nowrap; margin-right:2px}
+.leg{
+  display:inline-flex; align-items:center; gap:6px; white-space:nowrap;
+  border:1px solid var(--line); background:#fffdf7; color:var(--ink2);
+  padding:6px 11px; border-radius:999px; font-size:12.5px; font-weight:650; cursor:pointer;
+  transition:.16s ease;
+}
+.leg i{width:8px; height:8px; border-radius:50%}
+.leg:hover{transform:translateY(-1px); box-shadow:var(--shadow-s); color:var(--ink); border-color:#dcc9aa}
+
+/* ── KPI ─────────────────────────────── */
+.kpis{display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin:16px 0 2px}
+.kpi{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 13px 11px;
+  box-shadow:var(--shadow-s); position:relative; overflow:hidden;
+}
+.kpi::after{content:""; position:absolute; inset:0 auto 0 0; width:4px; border-radius:4px}
+.kpi-sage::after{background:var(--sage)} .kpi-terra::after{background:var(--terra)}
+.kpi-sky::after{background:var(--sky)} .kpi-hot::after{background:var(--hot)} .kpi-honey::after{background:var(--honey)}
+.kpi-val{font-size:25px; font-weight:800; letter-spacing:-.8px; line-height:1.15}
+.kpi-unit{font-size:11.5px; font-weight:700; color:var(--ink3); margin-left:2px}
+.kpi-label{font-size:12.5px; font-weight:700; color:var(--ink2); margin-top:1px}
+.kpi-sub{font-size:10.8px; color:var(--ink3); margin-top:3px; line-height:1.4}
+
+/* ── 섹션 헤더 ────────────────────────── */
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:26px 2px 10px}
+.sec-head h2{margin:0; font-size:16.5px; letter-spacing:-.3px}
+.sec-sub{font-size:12px; color:var(--ink3)}
+
+/* ── 긴급 ─────────────────────────────── */
+.urgent-row{display:grid; grid-auto-flow:column; grid-auto-columns:minmax(250px,1fr); gap:10px;
+  overflow-x:auto; padding-bottom:6px; scroll-snap-type:x mandatory}
+.urgent{
+  scroll-snap-align:start; text-align:left; cursor:pointer; font:inherit; color:inherit;
+  background:var(--card); border:1px solid var(--line); border-left-width:4px; border-radius:14px;
+  padding:11px 13px; display:flex; flex-direction:column; gap:3px; box-shadow:var(--shadow-s);
+  transition:.16s ease;
+}
+.urgent:hover{transform:translateY(-2px); box-shadow:var(--shadow)}
+.u-hot{border-left-color:var(--hot)} .u-warn{border-left-color:var(--honey)} .u-cool{border-left-color:var(--sky)}
+.u-when{font-size:11px; font-weight:800; letter-spacing:.2px}
+.u-hot .u-when{color:var(--hot-d)} .u-warn .u-when{color:var(--honey-d)} .u-cool .u-when{color:var(--sky-d)}
+.u-title{font-size:13.8px; font-weight:750; letter-spacing:-.2px}
+.u-body{font-size:11.8px; color:var(--ink2); line-height:1.45}
+
+/* ── 컨트롤 ───────────────────────────── */
+.controls{position:sticky; top:calc(62px + env(safe-area-inset-top)); z-index:40;
+  background:var(--bg); padding:8px 0 9px; margin-bottom:2px;
+  box-shadow:0 8px 12px -10px rgba(126,98,62,.45)}
+.tabs{display:flex; gap:7px; overflow-x:auto; padding:2px 1px 6px; scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  white-space:nowrap; cursor:pointer; font:inherit; font-size:13px; font-weight:700;
+  color:var(--ink2); background:#fffdf7; border:1px solid var(--line);
+  padding:7px 12px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;
+  transition:.15s ease;
+}
+.tab b{font-size:11px; color:var(--ink3); font-weight:800; background:#f4ead8; padding:1px 6px; border-radius:999px}
+.tab:hover{border-color:#dcc9aa}
+.tab.is-on{background:linear-gradient(160deg,#5f4a34,#43362a); color:#fff8ec; border-color:#43362a; box-shadow:var(--shadow-s)}
+.tab.is-on b{background:rgba(255,255,255,.18); color:#fff6e6}
+.filters{display:flex; gap:8px; align-items:center; flex-wrap:wrap}
+.chips{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; padding:1px}
+.chips::-webkit-scrollbar{display:none}
+.chip-s{cursor:pointer; font:inherit; font-size:12px; font-weight:650; color:var(--ink2);
+  background:transparent; border:1px dashed #ddcbaa; padding:5px 10px; border-radius:999px; white-space:nowrap}
+.chip-s.is-on{background:#fff7e8; border:1px solid var(--terra); color:var(--terra-d); font-weight:800}
+.search{flex:1 1 220px; min-width:190px; display:flex; align-items:center; gap:7px;
+  background:#fffdf7; border:1px solid var(--line); border-radius:12px; padding:6px 10px}
+.search svg{width:16px; height:16px; fill:none; stroke:var(--ink3); stroke-width:1.8; stroke-linecap:round}
+.search input{border:0; outline:0; background:transparent; font:inherit; font-size:13px; width:100%; color:var(--ink)}
+.search input::placeholder{color:#a8997f}
+
+/* ── 카드 ─────────────────────────────── */
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(304px,1fr)); gap:12px; align-items:start}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  padding:13px 14px 12px; box-shadow:var(--shadow-s); position:relative; overflow:hidden;
+  animation:pop .28s ease both;
+}
+@keyframes pop{from{opacity:0; transform:translateY(6px)}to{opacity:1; transform:none}}
+.card::before{content:""; position:absolute; inset:0 0 auto 0; height:3px}
+.c-hire::before{background:linear-gradient(90deg,#b0a13c,#d6c862)}
+.c-delivery::before{background:linear-gradient(90deg,#8fae63,#b6cc90)}
+.c-travel::before{background:linear-gradient(90deg,#cf6b4a,#e79a7d)}
+.c-blog::before{background:linear-gradient(90deg,#7fa5c4,#a8c6dc)}
+.c-point::before{background:linear-gradient(90deg,#d9a441,#ecc477)}
+.c-check::before{background:linear-gradient(90deg,#c0533a,#dd8a72)}
+.card-head{display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px}
+.cat-tag{font-size:10.8px; font-weight:800; color:var(--ink2); background:#f5ecdb; border-radius:999px; padding:2px 8px; letter-spacing:.1px}
+.dday{font-size:10.8px; font-weight:800; border-radius:999px; padding:2px 8px}
+.dday.hot{background:#fde6df; color:var(--hot-d)}
+.dday.soon{background:#fbedd2; color:#8a5a2b}
+.dday.cool{background:#e9f0f5; color:#35647f}
+.need{font-size:10.8px; font-weight:800; color:#fff; background:var(--hot); border-radius:999px; padding:2px 8px}
+.card-title{margin:0 0 3px; font-size:14.6px; letter-spacing:-.25px; line-height:1.4}
+.card-sub{margin:0 0 9px; font-size:12.2px; color:var(--ink2); line-height:1.45}
+.facts{list-style:none; margin:0 0 9px; padding:9px 10px; background:var(--card2); border:1px solid var(--line2); border-radius:11px}
+.facts li{display:flex; flex-wrap:wrap; gap:1px 8px; font-size:11.9px; line-height:1.5; padding:2.5px 0}
+.facts .k{flex:0 0 auto; min-width:62px; max-width:100%; color:var(--ink3); font-weight:750; word-break:break-all}
+.facts .v{flex:1 1 55%; min-width:0; color:var(--ink); word-break:keep-all}
+.card-note{margin:0 0 9px; font-size:11.7px; color:#7c6449; background:#fbf1e0; border-left:3px solid #e6c79a; padding:6px 9px; border-radius:0 8px 8px 0; line-height:1.5}
+.card-foot{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap}
+.status{font-size:10.6px; font-weight:800; border-radius:6px; padding:2px 7px}
+.s-auto{background:#e7f0e2; color:#42632f}
+.s-wait{background:#fdf0dc; color:#8a5a2b}
+.s-done{background:#ece9e4; color:#6f6455}
+.tags{display:flex; gap:5px; flex-wrap:wrap}
+.tag{font-size:10.4px; color:var(--ink3)}
+
+/* ── 체험단 패널 ──────────────────────── */
+.panel{margin:22px 0 6px; background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  box-shadow:var(--shadow-s); overflow:hidden}
+.panel-head{display:flex; justify-content:space-between; gap:12px; align-items:flex-start;
+  padding:14px 15px 12px; border-bottom:1px solid var(--line2); background:linear-gradient(180deg,#fffdf7,#fdf6e9); flex-wrap:wrap}
+.panel-head h3{margin:0 0 2px; font-size:15px; letter-spacing:-.2px}
+.panel-head p{margin:0; font-size:11.6px; color:var(--ink3)}
+.panel-tools{display:flex; gap:6px}
+.panel-tools button{font:inherit; font-size:11.5px; font-weight:700; color:var(--ink2);
+  background:#fffdf7; border:1px solid var(--line); border-radius:9px; padding:5px 9px; cursor:pointer}
+.panel-tools button:hover{border-color:#dcc9aa; color:var(--ink)}
+.site{border-bottom:1px solid var(--line2)}
+.site:last-child{border-bottom:0}
+.site summary{display:flex; align-items:center; gap:8px; cursor:pointer; padding:11px 15px;
+  font-size:13px; font-weight:800; list-style:none; color:var(--ink)}
+.site summary::-webkit-details-marker{display:none}
+.site summary::before{content:""; width:7px; height:7px; border-right:2px solid var(--ink3); border-bottom:2px solid var(--ink3);
+  transform:rotate(-45deg); transition:.18s; margin-right:2px}
+.site[open] summary::before{transform:rotate(45deg)}
+.site-host{font-size:11px; font-weight:600; color:var(--ink3)}
+.site-count{margin-left:auto; font-size:11px; font-weight:800; color:var(--ink3); background:#f4ead8; border-radius:999px; padding:1px 8px}
+.rows{padding:0 15px 10px}
+.row{padding:8px 0; border-top:1px dashed #efe3cf}
+.row:first-child{border-top:0}
+.row-main{display:flex; align-items:baseline; gap:8px}
+.idx{font-size:10.5px; font-weight:800; color:#a8997f; min-width:16px}
+.pname{font-size:12.8px; font-weight:650; flex:1; line-height:1.4}
+.val{font-size:11.6px; font-weight:800; color:var(--terra-d); white-space:nowrap}
+.row-meta{display:flex; flex-wrap:wrap; gap:4px 10px; margin:3px 0 0 24px; font-size:11px; color:var(--ink3)}
+.r-cat{background:#f2ebdc; border-radius:5px; padding:0 6px; color:#6d5d4a; font-weight:700}
+.r-ann{color:#8a6a48; font-weight:700}
+.r-tag{color:#9c7f55}
+.dim{opacity:.6}
+.panel-note{margin:0; padding:11px 15px; font-size:11.4px; color:#7c6449; background:#fbf2e2; border-top:1px solid var(--line2); line-height:1.55}
+
+/* ── 푸터 ─────────────────────────────── */
+.foot{margin:28px 0 10px}
+.foot-card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:13px 15px; box-shadow:var(--shadow-s)}
+.foot-card strong{font-size:12.5px}
+.foot-card ul{margin:7px 0 0; padding-left:16px}
+.foot-card li{font-size:11.4px; color:var(--ink3); line-height:1.6}
+.sign{margin:12px 0 0; text-align:center; font-size:11px; color:var(--ink3)}
+
+.empty{text-align:center; color:var(--ink3); font-size:13px; padding:26px 0}
+
+/* ── 그림 인터랙션 ────────────────────── */
+.zone{cursor:pointer; outline:none}
+.zone .lift{transition:transform .22s cubic-bezier(.2,.7,.3,1), filter .22s}
+.zone:hover .lift, .zone:focus-visible .lift{transform:translateY(-4px); filter:drop-shadow(0 6px 8px rgba(120,90,60,.22))}
+.zone:focus-visible .tagpill rect{stroke-width:2.6}
+.tagpill{transform-box:fill-box; transform-origin:center; transition:transform .2s}
+.zone:hover .tagpill{transform:translateY(-2px) scale(1.03)}
+.plane{transform-box:fill-box; transform-origin:center; animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-4deg)}}
+.badge{animation:pulse 2.2s ease-in-out infinite; transform-box:fill-box; transform-origin:center}
+@keyframes pulse{0%,100%{transform:scale(1); opacity:1}50%{transform:scale(1.16); opacity:.86}}
+.steam{animation:rise 3.4s ease-in-out infinite}
+@keyframes rise{0%{opacity:0; transform:translateY(3px)}35%{opacity:.7}100%{opacity:0; transform:translateY(-9px)}}
+.coin{animation:float 3.8s ease-in-out infinite; transform-box:fill-box; transform-origin:center}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.ringlight{animation:glow 4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.9}50%{opacity:1}}
+.screenlines{animation:flicker 5s ease-in-out infinite}
+@keyframes flicker{0%,92%,100%{opacity:.8}95%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important; transition:none !important}}
+
+/* ── 반응형 ───────────────────────────── */
+@media (max-width:980px){
+  .kpis{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:680px){
+  body{font-size:14.5px}
+  .wrap{padding:0 12px}
+  .bar{padding:9px 12px}
+  .logo{width:40px;height:40px;flex-basis:40px;border-radius:12px}
+  .logo span{font-size:22px}
+  .brand-txt h1{font-size:16px}
+  .today{font-size:11px; padding:5px 9px}
+  .hero-frame{border-radius:16px}
+  .tagpill,.leader{display:none}  /* 작은 화면에서는 그림 라벨 대신 아래 범례 사용 */
+  .kpis{grid-template-columns:repeat(2,1fr); gap:8px}
+  .kpi{padding:10px 11px}
+  .kpi-val{font-size:22px}
+  .cards{grid-template-columns:1fr}
+  .facts li{font-size:11.5px}
+  .facts .k{min-width:58px}
+  .controls{position:static; background:none; padding:4px 0 8px}
+  .urgent-row{grid-auto-columns:minmax(232px,84%)}
+  .legend-hint{display:none}
+}
+@media (max-width:420px){
+  .search{flex-basis:100%}
+  .kpi-sub{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><span>ㅋ</span></div>
+      <div class="brand-txt">
+        <h1>콜론 비서실</h1>
+        <p>오정민 님의 일을 한눈에</p>
+      </div>
+    </div>
+    <div class="today"><span class="dot"></span>2026년 11월 30일 (월)</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpis" aria-label="요약">
+    <div class="kpi kpi-sage">
+      <div class="kpi-val">3<span class="kpi-unit"></span></div>
+      <div class="kpi-label">자동 루틴</div>
+      <div class="kpi-sub">09:00 항공권 / 10:00 네이버페이 / 10:30 서로이웃</div>
+    </div><div class="kpi kpi-terra">
+      <div class="kpi-val">35<span class="kpi-unit"></span></div>
+      <div class="kpi-label">체험단 선정 대기</div>
+      <div class="kpi-sub">클라우드리뷰 21 · 리뷰노트 8 · 그 외 6</div>
+    </div><div class="kpi kpi-sky">
+      <div class="kpi-val">26<span class="kpi-unit"></span></div>
+      <div class="kpi-label">블로그 클립</div>
+      <div class="kpi-sub">전부 임시저장 · 발행 전</div>
+    </div><div class="kpi kpi-sage">
+      <div class="kpi-val">24<span class="kpi-unit"></span></div>
+      <div class="kpi-label">서로이웃 신청</div>
+      <div class="kpi-sub">11/29 12명 + 11/30 12명</div>
+    </div><div class="kpi kpi-hot">
+      <div class="kpi-val">13<span class="kpi-unit">건</span></div>
+      <div class="kpi-label">확인 필요</div>
+      <div class="kpi-sub">답을 기다리는 항목</div>
+    </div><div class="kpi kpi-honey">
+      <div class="kpi-val">2<span class="kpi-unit">건</span></div>
+      <div class="kpi-label">오늘 마감</div>
+      <div class="kpi-sub">아고다 코드 · 여기어때 쿠폰팩</div>
+    </div>
+  </section>
+
+  <div class="top-grid">
+  <section class="hero" aria-label="비서실 그림">
+    <div class="hero-frame">
+      <svg class="room" viewBox="0 0 940 700" role="img" aria-label="아이소메트릭 비서실 — 여행 보드, 채용·일정 보드, 블로그 스튜디오, 택배·체험단 코너, 확인 대기 서랍장, 포인트·쇼핑 코너">
+        <rect width="940" height="700" fill="#f9f3e8"/>
+        <defs><linearGradient id="gWallL" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#f4e7d2"/><stop offset="1" stop-color="#e9d9be"/></linearGradient><linearGradient id="gWallR" x1="1" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#eedfc8"/><stop offset="1" stop-color="#e6d4b7"/></linearGradient><linearGradient id="gFloor" x1="0" y1="0" x2=".65" y2="1"><stop offset="0" stop-color="#f3dfc2"/><stop offset=".5" stop-color="#ecd7b8"/><stop offset="1" stop-color="#e0c8a4"/></linearGradient><radialGradient id="gLampGlow"><stop offset="0" stop-color="#ffe4ad" stop-opacity=".6"/><stop offset="1" stop-color="#ffe4ad" stop-opacity="0"/></radialGradient><radialGradient id="gRing"><stop offset="0" stop-color="#fff8e4" stop-opacity=".98"/><stop offset=".55" stop-color="#ffeab8" stop-opacity=".5"/><stop offset="1" stop-color="#ffeab8" stop-opacity="0"/></radialGradient><linearGradient id="gScreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9cbdf"/><stop offset="1" stop-color="#e2f0f7"/></linearGradient><linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d6e8"/><stop offset="1" stop-color="#f0e3cb"/></linearGradient><radialGradient id="gVign" cx=".5" cy=".45" r=".65"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#8a6642" stop-opacity=".14"/></radialGradient></defs><polygon points="470.0,208.0 833.7,418.0 470.0,628.0 106.3,418.0" fill="url(#gFloor)" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><line x1="500.3" y1="225.5" x2="136.6" y2="435.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="530.6" y1="243.0" x2="166.9" y2="453.0" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="560.9" y1="260.5" x2="197.2" y2="470.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="591.2" y1="278.0" x2="227.5" y2="488.0" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="621.6" y1="295.5" x2="257.8" y2="505.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="651.9" y1="313.0" x2="288.1" y2="523.0" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="682.2" y1="330.5" x2="318.4" y2="540.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="712.5" y1="348.0" x2="348.8" y2="558.0" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="742.8" y1="365.5" x2="379.1" y2="575.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="773.1" y1="383.0" x2="409.4" y2="593.0" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="803.4" y1="400.5" x2="439.7" y2="610.5" stroke="#cfae86" stroke-width="1" opacity=".2"/><line x1="439.7" y1="225.5" x2="803.4" y2="435.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="409.4" y1="243.0" x2="773.1" y2="453.0" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="379.1" y1="260.5" x2="742.8" y2="470.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="348.8" y1="278.0" x2="712.5" y2="488.0" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="318.4" y1="295.5" x2="682.2" y2="505.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="288.1" y1="313.0" x2="651.9" y2="523.0" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="257.8" y1="330.5" x2="621.6" y2="540.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="227.5" y1="348.0" x2="591.2" y2="558.0" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="197.2" y1="365.5" x2="560.9" y2="575.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="166.9" y1="383.0" x2="530.6" y2="593.0" stroke="#cfae86" stroke-width=".7" opacity=".09"/><line x1="136.6" y1="400.5" x2="500.3" y2="610.5" stroke="#cfae86" stroke-width=".7" opacity=".09"/><polygon points="442.7,334.0 594.3,421.5 506.4,472.2 354.8,384.8" fill="#eacdb2" stroke="none" stroke-width="1.0" stroke-linejoin="round" opacity=".9"/><polygon points="444.2,345.4 574.6,420.6 504.9,460.9 374.5,385.6" fill="none"  stroke-linejoin="round" stroke="#d5ad8d" stroke-width="2" stroke-dasharray="8 6"/><polygon points="454.8,376.0 521.5,414.5 494.2,430.2 427.6,391.8" fill="#f1d9c5" stroke="none" stroke-width="1.0" stroke-linejoin="round" opacity=".7"/><polygon points="470.0,208.0 106.3,418.0 106.3,216.4 470.0,6.4" fill="url(#gWallL)" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,208.0 833.7,418.0 833.7,216.4 470.0,6.4" fill="url(#gWallR)" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><line x1="470.0" y1="208.0" x2="470.0" y2="6.4" stroke="#fffaf0" stroke-width="2.4" opacity=".8"/><polygon points="470.0,208.0 106.3,418.0 106.3,405.7 470.0,195.7" fill="#dcc3a0" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,208.0 833.7,418.0 833.7,405.7 470.0,195.7" fill="#d6bc98" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,13.7 106.3,223.7 106.3,216.4 470.0,6.4" fill="#e6d2b4" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,13.7 833.7,223.7 833.7,216.4 470.0,6.4" fill="#dfcaa9" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,208.0 833.7,418.0 833.7,402.6 470.0,192.6" fill="#b99a72" stroke="opacity=".1"" stroke-width="1.0" stroke-linejoin="round" /><polygon points="470.0,208.0 106.3,418.0 106.3,402.6 470.0,192.6" fill="#b99a72" stroke="opacity=".1"" stroke-width="1.0" stroke-linejoin="round" /><polygon points="442.7,138.3 350.3,191.7 350.3,107.7 442.7,54.3" fill="#a6815c" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="436.1,136.0 356.9,181.7 356.9,110.0 436.1,64.4" fill="url(#gSky)" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><ellipse cx="418.5" cy="104.8" rx="10.5" ry="5.8" fill="#fff" opacity=".78"/><ellipse cx="406.3" cy="117.3" rx="7.7" ry="4.2" fill="#fff" opacity=".78"/><ellipse cx="380.6" cy="114.0" rx="9.5" ry="5.2" fill="#fff" opacity=".78"/><line x1="396.6" y1="158.8" x2="396.6" y2="87.1" stroke="#b08a63" stroke-width="4"/><line x1="436.1" y1="100.2" x2="356.9" y2="145.9" stroke="#b08a63" stroke-width="4"/><polygon points="445.8,227.2 538.2,280.6 457.9,327.0 365.4,273.6" fill="#fff3d4" stroke="none" stroke-width="1.0" stroke-linejoin="round" opacity=".24"/><circle cx="548.8" cy="105.1" r="24" fill="#f7ead2" stroke="#a6815c" stroke-width="3.4"/><circle cx="548.8" cy="105.1" r="19" fill="none" stroke="#e2d0b2" stroke-width="1.4"/><line x1="548.8" y1="105.1" x2="550.8" y2="92.1" stroke="#8a6a48" stroke-width="2.6" stroke-linecap="round"/><line x1="548.8" y1="105.1" x2="559.8" y2="108.1" stroke="#8a6a48" stroke-width="2.2" stroke-linecap="round"/><circle cx="548.8" cy="105.1" r="2.6" fill="#cf6b4a"/><polygon points="529.1,153.9 568.5,176.7 568.5,144.5 529.1,121.7" fill="#fff6e6" stroke="#b99b74" stroke-width="2.2" stroke-linejoin="round" /><polygon points="532.4,152.8 565.2,171.7 565.2,145.6 532.4,126.7" fill="#efe3cd" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="532.4,152.8 565.2,171.7 565.2,158.8 532.4,139.9" fill="#c9dbc0" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="532.4,152.8 565.2,171.7 565.2,166.6 532.4,147.7" fill="#a8c2ae" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><circle cx="556.4" cy="147.6" r="5" fill="#f5cf9a"/><g class="zone" data-cat="travel" data-tip="여행 보드 — 2027년 2월 후쿠오카 인 · 오사카 아웃, 10명" tabindex="0" role="button"><g class="lift"><polygon points="639.7,234.6 812.5,334.4 812.5,236.3 639.7,136.6" fill="#8a6a48" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="644.3,233.0 808.0,327.5 808.0,237.9 644.3,143.4" fill="#f8ecd4" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="651.9,219.2 707.9,251.6 707.9,202.6 651.9,170.2" fill="#dae3c8" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="703.4,241.9 748.9,268.2 748.9,220.6 703.4,194.3" fill="#e8e5c6" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="745.8,277.6 788.3,302.1 788.3,262.9 745.8,238.4" fill="#dde8d4" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="677.6,183.7 704.9,199.4 704.9,184.0 677.6,168.3" fill="#cfe0ea" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polyline points="656.4,188.2 680.7,216.2 706.4,221.3 730.7,252.1 756.4,255.8 777.7,280.6" fill="none" stroke="#cf6b4a" stroke-width="2.4" stroke-dasharray="6 5" stroke-linecap="round"/><circle cx="656.4" cy="188.2" r="4.2" fill="#cf6b4a" stroke="#fffaf0" stroke-width="1.6"/><circle cx="706.4" cy="221.3" r="4.2" fill="#cf6b4a" stroke="#fffaf0" stroke-width="1.6"/><circle cx="756.4" cy="255.8" r="4.2" fill="#cf6b4a" stroke="#fffaf0" stroke-width="1.6"/><g transform="translate(777.7,280.6)"><g class="plane"><path d="M-3,0 L16,-5.5 L23,0 L16,5.5 Z" fill="#fffaf0" stroke="#8a6a48" stroke-width="1.3"/><path d="M4,-1.4 L10,-10 L13.5,-10 L11.5,-0.7 Z" fill="#eddcbe" stroke="#8a6a48" stroke-width="1"/><path d="M4,1.4 L10,10 L13.5,10 L11.5,0.7 Z" fill="#eddcbe" stroke="#8a6a48" stroke-width="1"/></g></g><polygon points="651.9,230.4 671.9,241.9 671.9,227.9 651.9,216.4" fill="#f7dbc7" stroke="#bd9f78" stroke-width="0.9" stroke-linejoin="round" /><line x1="655.8" y1="222.3" x2="669.8" y2="214.3" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><line x1="655.8" y1="229.3" x2="665.8" y2="224.3" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><polygon points="675.5,244.9 695.5,256.4 695.5,242.4 675.5,230.9" fill="#d8e7f1" stroke="#bd9f78" stroke-width="0.9" stroke-linejoin="round" /><line x1="679.4" y1="236.8" x2="693.4" y2="228.8" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><line x1="679.4" y1="243.8" x2="689.4" y2="238.8" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><polygon points="699.2,257.7 719.2,269.2 719.2,255.2 699.2,243.7" fill="#e8e1f0" stroke="#bd9f78" stroke-width="0.9" stroke-linejoin="round" /><line x1="703.1" y1="249.6" x2="717.1" y2="241.6" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><line x1="703.1" y1="256.6" x2="713.1" y2="251.6" stroke="#8a6a48" stroke-width="1.4" opacity=".6"/><circle cx="800.4" cy="240.5" r="5" fill="#cf6b4a" stroke="#fffaf0" stroke-width="1.7"/><polygon points="783.7,256.1 801.9,266.6 801.9,249.8 783.7,239.3" fill="#fff3a8" stroke="#c9b36a" stroke-width="0.8" stroke-linejoin="round" /></g><title>여행 보드 — 2월 후쿠오카·오사카 10인 여행</title></g><g class="zone" data-cat="hire" data-tip="채용·일정 보드 — 스타벅스 바리스타 접수, 수능 일정" tabindex="0" role="button"><g class="lift"><polygon points="307.8,221.8 180.5,295.3 180.5,208.5 307.8,135.0" fill="#a97f58" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="303.3,220.2 185.1,288.5 185.1,210.1 303.3,141.8" fill="#fbf3e2" stroke="none" stroke-width="1.0" stroke-linejoin="round" /><polygon points="299.7,218.2 283.0,227.8 283.0,214.3 299.7,204.7" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="277.8,230.8 261.2,240.4 261.2,226.9 277.8,217.3" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="256.0,243.4 239.3,253.0 239.3,239.5 256.0,229.9" fill="#f4bda4" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="234.2,255.9 217.5,265.6 217.5,252.1 234.2,242.5" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="212.4,268.6 195.7,278.2 195.7,264.7 212.4,255.1" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="299.7,200.2 283.0,209.9 283.0,196.4 299.7,186.8" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="277.8,212.8 261.2,222.5 261.2,209.0 277.8,199.4" fill="#bdd6ab" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="256.0,225.4 239.3,235.1 239.3,221.6 256.0,212.0" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="234.2,238.0 217.5,247.7 217.5,234.2 234.2,224.6" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="212.4,250.6 195.7,260.3 195.7,246.8 212.4,237.2" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="299.7,182.3 283.0,191.9 283.0,178.5 299.7,168.9" fill="#f4bda4" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="277.8,194.9 261.2,204.5 261.2,191.1 277.8,181.5" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="256.0,207.5 239.3,217.1 239.3,203.7 256.0,194.1" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="234.2,220.1 217.5,229.7 217.5,216.3 234.2,206.7" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="212.4,232.7 195.7,242.3 195.7,228.9 212.4,219.3" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="299.7,164.4 283.0,174.0 283.0,160.6 299.7,150.9" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="277.8,177.0 261.2,186.6 261.2,173.2 277.8,163.5" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="256.0,189.6 239.3,199.2 239.3,185.8 256.0,176.1" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="234.2,202.2 217.5,211.8 217.5,198.4 234.2,188.7" fill="#f4bda4" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><polygon points="212.4,214.8 195.7,224.4 195.7,211.0 212.4,201.3" fill="#f1e3cc" stroke="#d3bb98" stroke-width="0.55" stroke-linejoin="round" /><ellipse cx="277.5" cy="219.7" rx="11" ry="8" fill="none" stroke="#cf6b4a" stroke-width="2.4" transform="rotate(-8 277.5 219.7)"/><polygon points="245.1,208.5 210.8,228.3 210.8,207.8 245.1,188.1" fill="#eaf1f7" stroke="#b6c6d2" stroke-width="0.9" stroke-linejoin="round" /><line x1="240.8" y1="195.8" x2="227.8" y2="203.3" stroke="#94a8b8" stroke-width="1.2"/><line x1="240.8" y1="201.4" x2="227.8" y2="208.9" stroke="#94a8b8" stroke-width="1.2"/><line x1="240.8" y1="207.0" x2="227.8" y2="214.5" stroke="#94a8b8" stroke-width="1.2"/><polygon points="207.8,207.6 186.6,219.9 186.6,211.5 207.8,199.2" fill="#fff3a8" stroke="#c9b36a" stroke-width="0.7" stroke-linejoin="round" /></g><title>채용·일정 보드 — 스타벅스 청년 바리스타, 수능 일정</title></g><polygon points="347.2,208.9 312.4,229.0 312.4,225.4 347.2,205.2" fill="#c9a071" stroke="#8a6a48" stroke-width="0.9" stroke-linejoin="round" /><polygon points="343.3,215.6 330.0,223.3 330.0,218.9 343.3,211.1" fill="#b98d61" stroke="#8a6a48" stroke-width="0.7" stroke-linejoin="round" /><polygon points="330.0,223.3 316.6,231.0 316.6,226.6 330.0,218.9" fill="#b98d61" stroke="#8a6a48" stroke-width="0.7" stroke-linejoin="round" /><rect x="332.0" y="202.9" width="27.4" height="20.7" fill="#f2f6f1"/><ellipse cx="345.7" cy="223.6" rx="13.7" ry="6.9" fill="#f2f6f1" stroke="#4d6b52" stroke-width="1.3"/><ellipse cx="345.7" cy="202.9" rx="13.7" ry="6.9" fill="#dbe8dc" stroke="#4d6b52" stroke-width="1.3"/><rect x="331.6" y="202.1" width="28.3" height="3.9" fill="#2f5d43"/><ellipse cx="345.7" cy="206.0" rx="14.1" ry="7.1" fill="#2f5d43" stroke="#20402d" stroke-width="1.2"/><ellipse cx="345.7" cy="202.1" rx="14.1" ry="7.1" fill="#3d7351" stroke="#20402d" stroke-width="1.2"/><ellipse cx="345.7" cy="201.5" rx="4.4" ry="2.3" fill="#f4ecdf" stroke="#8b9a8c" stroke-width=".9"/><g class="steam" opacity=".55"><path d="M342.7,197.8 c-5,-6 5,-10 0,-15" fill="none" stroke="#fffdf6" stroke-width="2.3" stroke-linecap="round"/><path d="M353.7,199.8 c-4,-5 4,-9 0,-12" fill="none" stroke="#fffdf6" stroke-width="1.8" stroke-linecap="round" opacity=".8"/></g><g class="zone" data-cat="blog" data-tip="블로그 스튜디오 — 클립 26편, 서로이웃, 쿠팡 파트너스" tabindex="0" role="button"><g class="lift"><ellipse cx="375.4" cy="350.1" rx="32.1" ry="10.7" fill="#7a5636" opacity=".13"/><g class="char" transform="translate(376.0,349.8) scale(1.2)"><path d="M26,-26 q12,4 17,-6" fill="none" stroke="#6e4e33" stroke-width="13" stroke-linecap="round"/><path d="M26,-26 q12,4 17,-6" fill="none" stroke="#f8e8c6" stroke-width="8" stroke-linecap="round"/><ellipse cx="45" cy="-34" rx="5" ry="3.8" fill="#f8e8c6" stroke="#6e4e33" stroke-width="1.8"/><path d="M-27,-41 q-12,4 -16,13" fill="none" stroke="#6e4e33" stroke-width="12" stroke-linecap="round"/><path d="M-27,-41 q-12,4 -16,13" fill="none" stroke="#f8e8c6" stroke-width="7.5" stroke-linecap="round"/><ellipse cx="-45" cy="-30" rx="4.4" ry="3.4" fill="#f8e8c6" stroke="#6e4e33" stroke-width="1.8"/><path d="M-29,-86 L15,-86 Q26,-86 26,-75 L26,-4" fill="none" stroke="#6e4e33" stroke-width="19.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-29,-45 L26,-45" fill="none" stroke="#6e4e33" stroke-width="15.5" stroke-linecap="round"/><path d="M-29,-86 L15,-86 Q26,-86 26,-75 L26,-4" fill="none" stroke="#f8e8c6" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-29,-45 L26,-45" fill="none" stroke="#f8e8c6" stroke-width="11.5" stroke-linecap="round"/><ellipse cx="-15" cy="-62" rx="3.4" ry="4" fill="#4a3626"/><ellipse cx="-2" cy="-62" rx="3.4" ry="4" fill="#4a3626"/><circle cx="-15.9" cy="-63.4" r="1.15" fill="#fff"/><circle cx="-2.9" cy="-63.4" r="1.15" fill="#fff"/><path d="M-12,-53 q4,3.4 8,0" fill="none" stroke="#6e4e33" stroke-width="1.9" stroke-linecap="round"/><ellipse cx="-24" cy="-58" rx="3.4" ry="2.2" fill="#efb6a3" opacity=".8"/><ellipse cx="9" cy="-58" rx="2.6" ry="1.8" fill="#efb6a3" opacity=".45"/><path d="M-4,-92 q3,-11 12,-11 q-2,10 -12,11" fill="#9dbb8f" stroke="#6f8f61" stroke-width="1.4"/><path d="M-4,-92 L-4.4,-84" stroke="#6f8f61" stroke-width="1.6" stroke-linecap="round"/></g><ellipse cx="479.1" cy="404.0" rx="92.2" ry="22.5" fill="#7a5636" opacity=".13"/><polygon points="448.2,354.6 443.6,357.3 443.6,292.3 448.2,289.7" fill="#7d5c40" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="439.1,354.6 443.6,357.3 443.6,292.3 439.1,289.7" fill="#6f5138" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="439.1,289.7 443.6,292.3 448.2,289.7 443.6,287.1" fill="#8d6b47" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="567.6,423.6 563.1,426.2 563.1,361.3 567.6,358.6" fill="#7d5c40" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="558.5,423.6 563.1,426.2 563.1,361.3 558.5,358.6" fill="#6f5138" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="558.5,358.6 563.1,361.3 567.6,358.6 563.1,356.0" fill="#8d6b47" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="402.7,380.9 398.2,383.5 398.2,318.6 402.7,315.9" fill="#7d5c40" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="393.6,380.9 398.2,383.5 398.2,318.6 393.6,315.9" fill="#6f5138" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="393.6,315.9 398.2,318.6 402.7,315.9 398.2,313.3" fill="#8d6b47" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="522.1,449.9 517.6,452.5 517.6,387.5 522.1,384.9" fill="#7d5c40" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="513.0,449.9 517.6,452.5 517.6,387.5 513.0,384.9" fill="#6f5138" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="513.0,384.9 517.6,387.5 522.1,384.9 517.6,382.3" fill="#8d6b47" stroke="#5b4229" stroke-width="0.7" stroke-linejoin="round" /><polygon points="569.1,357.1 517.6,386.8 517.6,382.1 569.1,352.3" fill="#bd8d5f" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="391.8,314.2 517.6,386.8 517.6,382.1 391.8,309.4" fill="#a97c4f" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="391.8,309.4 517.6,382.1 569.1,352.3 443.3,279.7" fill="#d9b083" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="566.4,357.0 556.7,362.6 556.7,324.8 566.4,319.2" fill="#463d35" stroke="#2c2620" stroke-width="0.8" stroke-linejoin="round" /><polygon points="519.7,341.3 556.7,362.6 556.7,324.8 519.7,303.5" fill="#3b332c" stroke="#2c2620" stroke-width="0.8" stroke-linejoin="round" /><polygon points="519.7,303.5 556.7,324.8 566.4,319.2 529.4,297.9" fill="#4a4038" stroke="#2c2620" stroke-width="0.8" stroke-linejoin="round" /><polygon points="521.5,339.4 554.3,358.3 554.3,327.5 521.5,308.6" fill="url(#gScreen)" stroke="#2c2620" stroke-width="0.9" stroke-linejoin="round" /><g class="screenlines" opacity=".8"><line x1="525.8" y1="315.5" x2="547.6" y2="328.1" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><line x1="525.8" y1="322.2" x2="540.9" y2="331.0" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><line x1="525.8" y1="329.0" x2="545.2" y2="340.2" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><line x1="525.8" y1="335.7" x2="536.1" y2="341.6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g><polygon points="547.6,356.3 542.1,359.4 542.1,352.1 547.6,349.0" fill="#332c25" stroke="none" stroke-width="0.6" stroke-linejoin="round" /><polygon points="533.0,354.2 542.1,359.4 542.1,352.1 533.0,346.9" fill="#2c2620" stroke="none" stroke-width="0.6" stroke-linejoin="round" /><polygon points="533.0,346.9 542.1,352.1 547.6,349.0 538.5,343.7" fill="#3b332c" stroke="none" stroke-width="0.6" stroke-linejoin="round" /><g class="ringlight"><circle cx="442.4" cy="262.4" r="28" fill="url(#gRing)"/><circle cx="442.4" cy="262.4" r="14" fill="none" stroke="#ffeec4" stroke-width="7.5" opacity=".95"/><circle cx="442.4" cy="262.4" r="14" fill="none" stroke="#fffdf4" stroke-width="3.6"/><line x1="442.4" y1="276.4" x2="442.4" y2="298.4" stroke="#a29a8c" stroke-width="2.8"/><ellipse cx="442.4" cy="298.4" rx="9.5" ry="4.4" fill="#a29a8c"/></g><polygon points="492.4,340.2 480.9,346.9 480.9,344.6 492.4,338.0" fill="#dcd2bf" stroke="#9c8a72" stroke-width="0.6" stroke-linejoin="round" /><polygon points="447.0,327.3 480.9,346.9 480.9,344.6 447.0,325.0" fill="#d1c3ad" stroke="#9c8a72" stroke-width="0.6" stroke-linejoin="round" /><polygon points="447.0,325.0 480.9,344.6 492.4,338.0 458.5,318.4" fill="#ebe2d1" stroke="#9c8a72" stroke-width="0.6" stroke-linejoin="round" /><polygon points="452.4,299.8 439.7,307.1 439.7,305.7 452.4,298.4" fill="#f4ecda" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /><polygon points="423.3,297.7 439.7,307.1 439.7,305.7 423.3,296.3" fill="#ece2ce" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /><polygon points="423.3,296.3 439.7,305.7 452.4,298.4 436.1,288.9" fill="#fffaf0" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /><g transform="rotate(-9 436.1 292.1)"><polygon points="450.9,298.6 440.0,304.9 440.0,304.1 450.9,297.8" fill="#f8f0de" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /><polygon points="425.4,296.5 440.0,304.9 440.0,304.1 425.4,295.7" fill="#f0e6d2" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /><polygon points="425.4,295.7 440.0,304.1 450.9,297.8 436.4,289.4" fill="#ffffff" stroke="#b9a98c" stroke-width="0.5" stroke-linejoin="round" /></g><rect x="470.1" y="342.4" width="22.3" height="10.6" fill="#f7f2ea"/><ellipse cx="481.2" cy="353.0" rx="11.1" ry="5.6" fill="#f7f2ea" stroke="#8b7f6c" stroke-width="1.1"/><ellipse cx="481.2" cy="342.4" rx="11.1" ry="5.6" fill="#fffdf7" stroke="#8b7f6c" stroke-width="1.1"/><ellipse cx="481.2" cy="342.4" rx="6.5" ry="3.2" fill="none" stroke="#cf6b4a" stroke-width="1.1" opacity=".6"/><rect x="436.2" y="281.1" width="15.4" height="11.8" fill="#cf8f6e"/><ellipse cx="443.9" cy="292.9" rx="7.7" ry="3.9" fill="#cf8f6e" stroke="#8a5a44" stroke-width="1.0"/><ellipse cx="443.9" cy="281.1" rx="7.7" ry="3.9" fill="#e2a383" stroke="#8a5a44" stroke-width="1.0"/><line x1="443.9" y1="281.7" x2="443.9" y2="276.1" stroke="#d9a441" stroke-width="2.3" stroke-linecap="round"/><line x1="443.9" y1="283.1" x2="443.9" y2="278.6" stroke="#8a9c7a" stroke-width="2.3" stroke-linecap="round"/><ellipse cx="527.6" cy="481.0" rx="19.3" ry="8.6" fill="#7a5636" opacity=".11"/><g class="tripod"><line x1="527.6" y1="481.0" x2="514.6" y2="509.0" stroke="#6f6152" stroke-width="2.8"/><line x1="527.6" y1="481.0" x2="541.6" y2="508.0" stroke="#6f6152" stroke-width="2.8"/><line x1="527.6" y1="481.0" x2="528.6" y2="511.0" stroke="#6f6152" stroke-width="2.8"/><line x1="527.6" y1="481.0" x2="527.6" y2="423.0" stroke="#6f6152" stroke-width="3.6"/><rect x="518.1" y="391.0" width="19" height="32" rx="4" fill="#3d3a36" stroke="#211f1c" stroke-width="1.3"/><rect x="520.1" y="394.0" width="15" height="25" rx="2" fill="#a8cbdf"/><circle cx="527.6" cy="402.0" r="1.8" fill="#cf6b4a"/></g></g><title>블로그 스튜디오 — 클립 26편, 서로이웃, 쿠팡 파트너스</title></g><g class="zone" data-cat="delivery" data-tip="택배·체험단 — 무료 배송형 35건 신청, 선정 대기" tabindex="0" role="button"><g class="lift"><ellipse cx="245.7" cy="379.5" rx="42.9" ry="30.0" fill="#7a5636" opacity=".11"/><polygon points="307.8,366.4 304.2,368.5 304.2,264.9 307.8,262.8" fill="#bb8f63" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="263.3,344.9 304.2,368.5 304.2,264.9 263.3,241.2" fill="#b1855a" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="263.3,241.2 304.2,264.9 307.8,262.8 266.9,239.1" fill="#c79c72" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="270.6,344.9 187.2,393.0 187.2,289.4 270.6,241.2" fill="#b98d61" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,390.9 187.2,393.0 187.2,289.4 183.6,287.3" fill="#a97f58" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,287.3 187.2,289.4 270.6,241.2 266.9,239.1" fill="#c79c72" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="307.8,366.4 224.5,414.5 224.5,310.9 307.8,262.8" fill="#b98d61" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="220.8,412.4 224.5,414.5 224.5,310.9 220.8,308.8" fill="#a97f58" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="220.8,308.8 224.5,310.9 307.8,262.8 304.2,260.7" fill="#c79c72" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="307.8,364.1 224.5,412.3 224.5,408.3 307.8,360.2" fill="#c4976b" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,388.6 224.5,412.3 224.5,408.3 183.6,384.7" fill="#b1855a" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,384.7 224.5,408.3 307.8,360.2 266.9,336.6" fill="#dfbd92" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="307.8,330.5 224.5,378.7 224.5,374.7 307.8,326.6" fill="#c4976b" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,355.0 224.5,378.7 224.5,374.7 183.6,351.1" fill="#b1855a" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,351.1 224.5,374.7 307.8,326.6 266.9,303.0" fill="#dfbd92" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="307.8,296.9 224.5,345.1 224.5,341.1 307.8,293.0" fill="#c4976b" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,321.4 224.5,345.1 224.5,341.1 183.6,317.5" fill="#b1855a" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,317.5 224.5,341.1 307.8,293.0 266.9,269.4" fill="#dfbd92" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="307.8,266.1 224.5,314.3 224.5,310.3 307.8,262.2" fill="#c4976b" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,290.6 224.5,314.3 224.5,310.3 183.6,286.7" fill="#b1855a" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><polygon points="183.6,286.7 224.5,310.3 307.8,262.2 266.9,238.6" fill="#dfbd92" stroke="#6f5138" stroke-width="0.8" stroke-linejoin="round" /><rect x="229.5" y="317.6" width="17.1" height="14.2" fill="#f3dde6"/><ellipse cx="238.1" cy="331.9" rx="8.6" ry="4.3" fill="#f3dde6" stroke="#a08a70" stroke-width=".8"/><rect x="231.1" y="314.5" width="14.1" height="3.1" fill="#c98fa4"/><ellipse cx="238.1" cy="314.5" rx="7.0" ry="3.5" fill="#c98fa4" stroke="#a08a70" stroke-width=".8"/><rect x="247.5" y="326.5" width="18.9" height="11.0" fill="#dfeadd"/><ellipse cx="256.9" cy="337.5" rx="9.4" ry="4.7" fill="#dfeadd" stroke="#a08a70" stroke-width=".8"/><rect x="249.2" y="323.5" width="15.5" height="3.0" fill="#9fb99a"/><ellipse cx="256.9" cy="323.5" rx="7.7" ry="3.9" fill="#9fb99a" stroke="#a08a70" stroke-width=".8"/><rect x="210.9" y="336.7" width="18.0" height="12.7" fill="#f6e6c9"/><ellipse cx="219.9" cy="349.4" rx="9.0" ry="4.5" fill="#f6e6c9" stroke="#a08a70" stroke-width=".8"/><rect x="212.6" y="333.7" width="14.8" height="3.0" fill="#c5a878"/><ellipse cx="219.9" cy="333.7" rx="7.4" ry="3.7" fill="#c5a878" stroke="#a08a70" stroke-width=".8"/><rect x="238.2" y="278.7" width="16.3" height="13.8" fill="#e2ebf4"/><ellipse cx="246.3" cy="292.5" rx="8.1" ry="4.1" fill="#e2ebf4" stroke="#a08a70" stroke-width=".8"/><rect x="239.6" y="275.7" width="13.4" height="3.0" fill="#a7b8c7"/><ellipse cx="246.3" cy="275.7" rx="6.7" ry="3.3" fill="#a7b8c7" stroke="#a08a70" stroke-width=".8"/><rect x="238.7" y="297.1" width="18.9" height="10.4" fill="#f5dccb"/><ellipse cx="248.1" cy="307.5" rx="9.4" ry="4.7" fill="#f5dccb" stroke="#a08a70" stroke-width=".8"/><rect x="240.4" y="294.1" width="15.5" height="3.0" fill="#c79b83"/><ellipse cx="248.1" cy="294.1" rx="7.7" ry="3.9" fill="#c79b83" stroke="#a08a70" stroke-width=".8"/><rect x="208.3" y="300.6" width="17.1" height="15.2" fill="#ece1f2"/><ellipse cx="216.9" cy="315.8" rx="8.6" ry="4.3" fill="#ece1f2" stroke="#a08a70" stroke-width=".8"/><rect x="209.9" y="297.3" width="14.1" height="3.3" fill="#b5a2c1"/><ellipse cx="216.9" cy="297.3" rx="7.0" ry="3.5" fill="#b5a2c1" stroke="#a08a70" stroke-width=".8"/><polygon points="269.0,264.3 253.9,273.1 253.9,261.3 269.0,252.6" fill="#e9cfae" stroke="#9a7a54" stroke-width="0.7" stroke-linejoin="round" /><polygon points="237.2,263.4 253.9,273.1 253.9,261.3 237.2,251.7" fill="#ddc1a0" stroke="#9a7a54" stroke-width="0.7" stroke-linejoin="round" /><polygon points="237.2,251.7 253.9,261.3 269.0,252.6 252.4,242.9" fill="#f7e3c9" stroke="#9a7a54" stroke-width="0.7" stroke-linejoin="round" /><line x1="260.9" y1="259.6" x2="245.7" y2="268.3" stroke="#cf6b4a" stroke-width="2"/><rect x="245.8" y="258.1" width="18.0" height="13.8" fill="#d9e8d5"/><ellipse cx="254.8" cy="271.8" rx="9.0" ry="4.5" fill="#d9e8d5" stroke="#a08a70" stroke-width=".8"/><rect x="247.4" y="255.0" width="14.8" height="3.0" fill="#9db79a"/><ellipse cx="254.8" cy="255.0" rx="7.4" ry="3.7" fill="#9db79a" stroke="#a08a70" stroke-width=".8"/><rect x="224.5" y="279.6" width="16.3" height="11.0" fill="#f2e0ee"/><ellipse cx="232.7" cy="290.6" rx="8.1" ry="4.1" fill="#f2e0ee" stroke="#a08a70" stroke-width=".8"/><rect x="226.0" y="276.6" width="13.4" height="3.0" fill="#bfa2bb"/><ellipse cx="232.7" cy="276.6" rx="6.7" ry="3.3" fill="#bfa2bb" stroke="#a08a70" stroke-width=".8"/><polygon points="325.1,414.9 293.3,433.2 293.3,407.5 325.1,389.1" fill="#dbbd98" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="256.3,411.9 293.3,433.2 293.3,407.5 256.3,386.1" fill="#cca87e" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="256.3,386.1 293.3,407.5 325.1,389.1 288.1,367.7" fill="#ecd4b3" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><line x1="306.6" y1="378.4" x2="274.8" y2="396.8" stroke="#b08a5e" stroke-width="1.6"/><line x1="272.4" y1="377.4" x2="309.4" y2="398.8" stroke="#b08a5e" stroke-width="1.6"/><polygon points="287.2,435.0 260.6,450.4 260.6,429.7 287.2,414.3" fill="#e0c29c" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="229.6,432.5 260.6,450.4 260.6,429.7 229.6,411.8" fill="#d2ad83" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="229.6,411.8 260.6,429.7 287.2,414.3 256.3,396.4" fill="#f0daba" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="320.6,390.0 296.9,403.6 296.9,384.0 320.6,370.4" fill="#e3c7a3" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="269.0,387.5 296.9,403.6 296.9,384.0 269.0,367.9" fill="#d6b48c" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><polygon points="269.0,367.9 296.9,384.0 320.6,370.4 292.7,354.3" fill="#f5e5ca" stroke="#8a6a48" stroke-width="1.0" stroke-linejoin="round" /><g transform="rotate(-10 292.7 387.4)"><rect x="285.7" y="347.4" width="30" height="20" rx="2" fill="#fffdf6" stroke="#c9b795" stroke-width="1"/><line x1="289.7" y1="351.4" x2="309.7" y2="349.4" stroke="#c0b096" stroke-width="1.1"/><line x1="289.7" y1="356.4" x2="309.7" y2="354.4" stroke="#c0b096" stroke-width="1.1"/><line x1="289.7" y1="361.4" x2="309.7" y2="359.4" stroke="#c0b096" stroke-width="1.1"/></g><polygon points="231.5,409.8 207.8,423.4 207.8,416.1 231.5,402.5" fill="#bb976b" stroke="#8a6a48" stroke-width="0.9" stroke-linejoin="round" /><polygon points="181.1,408.0 207.8,423.4 207.8,416.1 181.1,400.7" fill="#b08a5e" stroke="#8a6a48" stroke-width="0.9" stroke-linejoin="round" /><polygon points="181.1,400.7 207.8,416.1 231.5,402.5 204.8,387.1" fill="#c9a97f" stroke="#8a6a48" stroke-width="0.9" stroke-linejoin="round" /><path d="M204.8,389.6 l12,-7 l9,4.5 l-2,11 l-19,3 z" fill="#fdf7ec" opacity=".95" stroke="#d9c9ac" stroke-width="1"/></g><title>택배·체험단 — 무료 배송형 35건 신청 완료</title></g><g class="zone" data-cat="check" data-tip="확인 대기 서랍장 — 답을 기다리는 항목" tabindex="0" role="button"><g class="lift"><ellipse cx="627.6" cy="451.2" rx="45.0" ry="19.3" fill="#7a5636" opacity=".12"/><polygon points="676.1,453.0 632.2,478.4 632.2,391.6 676.1,366.2" fill="#b1855a" stroke="#6f5138" stroke-width="1.0" stroke-linejoin="round" /><polygon points="580.6,448.6 632.2,478.4 632.2,391.6 580.6,361.8" fill="#a67c52" stroke="#6f5138" stroke-width="1.0" stroke-linejoin="round" /><polygon points="580.6,361.8 632.2,391.6 676.1,366.2 624.6,336.4" fill="#c79c72" stroke="#6f5138" stroke-width="1.0" stroke-linejoin="round" /><polygon points="670.4,447.3 667.6,448.9 667.6,426.5 670.4,424.9" fill="#cc9f74" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,423.5 667.6,448.9 667.6,426.5 623.7,401.1" fill="#bd9268" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,401.1 667.6,426.5 670.4,424.9 626.4,399.5" fill="#e0c09a" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><circle cx="645.8" cy="424.5" r="3.6" fill="#f6e8ce" stroke="#6f5138" stroke-width="1"/><polygon points="670.4,420.4 667.6,422.0 667.6,399.6 670.4,398.0" fill="#cc9f74" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,396.6 667.6,422.0 667.6,399.6 623.7,374.2" fill="#bd9268" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,374.2 667.6,399.6 670.4,398.0 626.4,372.6" fill="#e0c09a" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><circle cx="645.8" cy="397.6" r="3.6" fill="#f6e8ce" stroke="#6f5138" stroke-width="1"/><polygon points="670.4,393.5 667.6,395.1 667.6,372.7 670.4,371.1" fill="#cc9f74" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,369.7 667.6,395.1 667.6,372.7 623.7,347.3" fill="#bd9268" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><polygon points="623.7,347.3 667.6,372.7 670.4,371.1 626.4,345.8" fill="#e0c09a" stroke="#6f5138" stroke-width="0.9" stroke-linejoin="round" /><circle cx="645.8" cy="370.8" r="3.6" fill="#f6e8ce" stroke="#6f5138" stroke-width="1"/><path d="M620.0,346.4 l15,-10 l4.5,11.5 l-14,9.5 z" fill="#fffdf6" stroke="#c6b393" stroke-width="1.1"/><path d="M641.3,355.5 l12,-10 l5,10.5 l-12,9.5 z" fill="#eef3f7" stroke="#b3c3cf" stroke-width="1.1"/><g class="badge"><circle cx="674.6" cy="363.2" r="13" fill="#cf6b4a" stroke="#fffaf0" stroke-width="2.4"/><text x="674.6" y="368.2" font-size="14" font-weight="800" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif">!</text></g></g><title>확인 대기 — 답이 필요한 항목</title></g><g class="zone" data-cat="point" data-tip="포인트·쇼핑 — 네이버페이 적립, 쿠팡 파트너스" tabindex="0" role="button"><g class="lift"><ellipse cx="504.9" cy="522.1" rx="64.3" ry="23.6" fill="#7a5636" opacity=".11"/><g class="basket"><path d="M393.0,500.1 L441.0,500.1 L435.0,528.1 L399.0,528.1 Z" fill="#e2d5bd" stroke="#8a7355" stroke-width="2"/><line x1="405.0" y1="501.1" x2="400.0" y2="527.1" stroke="#ab9375" stroke-width="1.3"/><line x1="417.0" y1="501.1" x2="412.0" y2="527.1" stroke="#ab9375" stroke-width="1.3"/><line x1="429.0" y1="501.1" x2="424.0" y2="527.1" stroke="#ab9375" stroke-width="1.3"/><path d="M396.0,500.1 q21,-24 42,0" fill="none" stroke="#8a7355" stroke-width="2.4"/><circle cx="410.0" cy="495.1" r="6" fill="#cbd9bd" stroke="#7c8f6b" stroke-width="1.3"/><circle cx="425.0" cy="493.1" r="5" fill="#e8c1a8" stroke="#a97c5c" stroke-width="1.3"/></g><g class="piggy"><ellipse cx="523.0" cy="497.1" rx="33" ry="24" fill="#eaa992" stroke="#a96a52" stroke-width="2.2"/><path d="M542.0,480.1 q-13,-13 -1,-21 q8,-2 10,8" fill="#eaa992" stroke="#a96a52" stroke-width="2"/><ellipse cx="554.0" cy="501.1" rx="8" ry="5.6" fill="#f4c8b6" stroke="#a96a52" stroke-width="1.7"/><circle cx="552.0" cy="499.1" r="1.5" fill="#a96a52"/><circle cx="557.0" cy="499.1" r="1.5" fill="#a96a52"/><circle cx="535.0" cy="487.1" r="2.6" fill="#7a4a38"/><rect x="510.0" y="472.1" width="16" height="4.2" rx="2.1" fill="#7a4a38"/><ellipse cx="495.0" cy="497.1" rx="5.6" ry="4.2" fill="#cf9078"/><rect x="504.0" y="518.1" width="8" height="9" rx="4" fill="#b8765e"/><rect x="517.0" y="518.1" width="8" height="9" rx="4" fill="#b8765e"/><rect x="530.0" y="518.1" width="8" height="9" rx="4" fill="#b8765e"/><rect x="542.0" y="518.1" width="8" height="9" rx="4" fill="#b8765e"/></g><g class="coin"><circle cx="507.0" cy="458.1" r="9.5" fill="#f5d78e" stroke="#c39a3e" stroke-width="2"/><text x="507.0" y="461.6" font-size="10" font-weight="800" text-anchor="middle" fill="#a8802c" font-family="system-ui,sans-serif">W</text></g><ellipse cx="377.6" cy="514.0" rx="8.5" ry="4" fill="#f5d78e" stroke="#c39a3e" stroke-width="1.3"/><ellipse cx="377.9" cy="513.5" rx="8.5" ry="4" fill="#f5d78e" stroke="#c39a3e" stroke-width="1.3"/><ellipse cx="378.2" cy="513.0" rx="8.5" ry="4" fill="#f5d78e" stroke="#c39a3e" stroke-width="1.3"/></g><title>포인트·쇼핑 — 네이버페이 528원, 쿠팡 파트너스</title></g><ellipse cx="458.8" cy="241.8" rx="23.6" ry="11.8" fill="#7a5636" opacity=".1"/><rect x="442.5" y="225.0" width="32.6" height="16.8" fill="#d9b08c"/><ellipse cx="458.8" cy="241.8" rx="16.3" ry="8.1" fill="#d9b08c" stroke="#8a6a48" stroke-width="1.2"/><ellipse cx="458.8" cy="225.0" rx="16.3" ry="8.1" fill="#c99a72" stroke="#8a6a48" stroke-width="1.2"/><path d="M458.8,225.0 q-3.9,-12.6 -7.0,-28.0" fill="none" stroke="#6f8f61" stroke-width="2.2"/><ellipse cx="451.8" cy="197.0" rx="8.0" ry="4.6" fill="#9dbb8f" stroke="#6f8f61" stroke-width="1.3" transform="rotate(-24 451.8 197.0)"/><path d="M458.8,225.0 q0.6,-16.2 1.0,-36.0" fill="none" stroke="#6f8f61" stroke-width="2.2"/><ellipse cx="459.8" cy="189.0" rx="8.8" ry="5.1" fill="#9dbb8f" stroke="#6f8f61" stroke-width="1.3" transform="rotate(2 459.8 189.0)"/><path d="M458.8,225.0 q5.0,-11.7 9.0,-26.0" fill="none" stroke="#6f8f61" stroke-width="2.2"/><ellipse cx="467.8" cy="199.0" rx="7.4" ry="4.2" fill="#9dbb8f" stroke="#6f8f61" stroke-width="1.3" transform="rotate(26 467.8 199.0)"/><path d="M458.8,225.0 q-0.6,-9.5 -1.0,-21.0" fill="none" stroke="#6f8f61" stroke-width="2.2"/><ellipse cx="457.8" cy="204.0" rx="6.8" ry="3.9" fill="#9dbb8f" stroke="#6f8f61" stroke-width="1.3" transform="rotate(-6 457.8 204.0)"/><g class="lamp"><line x1="436.7" y1="279.8" x2="436.7" y2="181.8" stroke="#a29a8c" stroke-width="3"/><ellipse cx="436.7" cy="279.8" rx="10" ry="5" fill="#a29a8c"/><path d="M417.7,181.8 L455.7,181.8 L449.7,159.8 L423.7,159.8 Z" fill="#f7e6bf" stroke="#c9ab7a" stroke-width="1.7"/><ellipse cx="436.7" cy="185.8" rx="56" ry="32" fill="url(#gLampGlow)"/></g><polygon points="733.7,412.8 713.7,424.3 713.7,419.8 733.7,408.3" fill="#c07454" stroke="#8a4a30" stroke-width="0.8" stroke-linejoin="round" /><polygon points="686.4,408.6 713.7,424.3 713.7,419.8 686.4,404.1" fill="#b06748" stroke="#8a4a30" stroke-width="0.8" stroke-linejoin="round" /><polygon points="686.4,404.1 713.7,419.8 733.7,408.3 706.4,392.5" fill="#cf7f5f" stroke="#8a4a30" stroke-width="0.8" stroke-linejoin="round" /><polygon points="731.3,409.0 713.1,419.5 713.1,415.8 731.3,405.3" fill="#81996f" stroke="#54684a" stroke-width="0.8" stroke-linejoin="round" /><polygon points="687.6,404.8 713.1,419.5 713.1,415.8 687.6,401.1" fill="#728a62" stroke="#54684a" stroke-width="0.8" stroke-linejoin="round" /><polygon points="687.6,401.1 713.1,415.8 731.3,405.3 705.8,390.6" fill="#8fa87c" stroke="#54684a" stroke-width="0.8" stroke-linejoin="round" /><circle cx="471.5" cy="461.6" r="4.4" fill="#fbf5e8" stroke="#d3c2a4" stroke-width="1"/><circle cx="471.5" cy="470.3" r="3.3" fill="#fbf5e8" stroke="#d3c2a4" stroke-width="1"/><rect x="0" y="0" width="940" height="700" fill="url(#gVign)" pointer-events="none"/><g class="leader"><line x1="846.0" y1="458.0" x2="811.9" y2="318.6" stroke="#a4492a" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="811.9" cy="318.6" r="3.2" fill="#a4492a" opacity=".6"/></g><g class="tagpill"><rect x="802.0" y="444.5" width="88.0" height="27" rx="13.5" fill="#fffdf6" stroke="#a4492a" stroke-width="1.5"/><circle cx="815.0" cy="458.0" r="4.4" fill="#cf6b4a"/><text x="853.0" y="462.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#a4492a" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">여행 보드</text></g><g class="leader"><line x1="182.0" y1="150.0" x2="300.3" y2="147.8" stroke="#6f6220" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="300.3" cy="147.8" r="3.2" fill="#6f6220" opacity=".6"/></g><g class="tagpill"><rect x="138.0" y="136.5" width="88.0" height="27" rx="13.5" fill="#fffdf6" stroke="#6f6220" stroke-width="1.5"/><circle cx="151.0" cy="150.0" r="4.4" fill="#b0a13c"/><text x="189.0" y="154.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#6f6220" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">채용·일정</text></g><g class="leader"><line x1="344.0" y1="616.0" x2="385.1" y2="343.8" stroke="#356b86" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="385.1" cy="343.8" r="3.2" fill="#356b86" opacity=".6"/></g><g class="tagpill"><rect x="279.6" y="602.5" width="128.8" height="27" rx="13.5" fill="#fffdf6" stroke="#356b86" stroke-width="1.5"/><circle cx="292.6" cy="616.0" r="4.4" fill="#7fa5c4"/><text x="351.0" y="620.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#356b86" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">블로그 스튜디오</text></g><g class="leader"><line x1="176.0" y1="508.0" x2="230.5" y2="370.8" stroke="#4f6b35" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="230.5" cy="370.8" r="3.2" fill="#4f6b35" opacity=".6"/></g><g class="tagpill"><rect x="125.2" y="494.5" width="101.6" height="27" rx="13.5" fill="#fffdf6" stroke="#4f6b35" stroke-width="1.5"/><circle cx="138.2" cy="508.0" r="4.4" fill="#8fae63"/><text x="183.0" y="512.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#4f6b35" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">택배·체험단</text></g><g class="leader"><line x1="856.0" y1="596.0" x2="645.8" y2="422.9" stroke="#9c4230" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="645.8" cy="422.9" r="3.2" fill="#9c4230" opacity=".6"/></g><g class="tagpill"><rect x="812.0" y="582.5" width="88.0" height="27" rx="13.5" fill="#fffdf6" stroke="#9c4230" stroke-width="1.5"/><circle cx="825.0" cy="596.0" r="4.4" fill="#cf6b4a"/><text x="863.0" y="600.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#9c4230" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">확인 대기</text></g><g class="leader"><line x1="736.0" y1="660.0" x2="524.6" y2="517.4" stroke="#8a5a2b" stroke-width="1.3" opacity=".45" stroke-dasharray="4 3"/><circle cx="524.6" cy="517.4" r="3.2" fill="#8a5a2b" opacity=".6"/></g><g class="tagpill"><rect x="685.2" y="646.5" width="101.6" height="27" rx="13.5" fill="#fffdf6" stroke="#8a5a2b" stroke-width="1.5"/><circle cx="698.2" cy="660.0" r="4.4" fill="#d9a441"/><text x="743.0" y="664.6" font-size="12.8" font-weight="700" text-anchor="middle" fill="#8a5a2b" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif">포인트·쇼핑</text></g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span class="legend-hint">그림을 눌러도 이동해요</span>
+      <button class="leg l-hire" data-jump="hire"><i style="background:#7a6a26"></i>채용·입시</button><button class="leg l-delivery" data-jump="delivery"><i style="background:#4f6b35"></i>택배·체험단</button><button class="leg l-travel" data-jump="travel"><i style="background:#a4492a"></i>여행·관심사</button><button class="leg l-blog" data-jump="blog"><i style="background:#356b86"></i>블로그·수익화</button><button class="leg l-point" data-jump="point"><i style="background:#8a5a2b"></i>포인트·쇼핑</button><button class="leg l-check" data-jump="check"><i style="background:#9c4230"></i>확인 필요</button>
+    </div>
+  </section>
+
+  <section class="urgent-wrap" aria-label="오늘과 마감 임박">
+    <div class="sec-head"><h2>오늘 챙길 일</h2><span class="sec-sub">11/30 · 마감 순</span></div>
+    <div class="urgent-row"><button class="urgent u-hot" data-jump="travel">
+      <span class="u-when">오늘 23:59</span>
+      <span class="u-title">아고다 메가세일 코드 종료</span>
+      <span class="u-body">MOMENT08AGD 8% · NEWMOMENT12 12%(신규) — 로그인 필수, 지정 링크로 접속</span>
+    </button><button class="urgent u-hot" data-jump="travel">
+      <span class="u-when">오늘 23:59</span>
+      <span class="u-title">여기어때 11월 해외여행 쿠폰팩 종료</span>
+      <span class="u-body">쿠폰팩 다운로드·사용 모두 오늘까지 · 항공 프로모션도 함께 종료</span>
+    </button><button class="urgent u-warn" data-jump="point">
+      <span class="u-when">오늘</span>
+      <span class="u-title">네이버페이 QR 재로그인 대기</span>
+      <span class="u-body">10:00 적립이 로그인 풀림으로 멈춤 — 재로그인하면 바로 이어서 적립</span>
+    </button><button class="urgent u-warn" data-jump="delivery">
+      <span class="u-when">오늘</span>
+      <span class="u-title">오늘 마감 체험단 9건 (신청 완료)</span>
+      <span class="u-body">재떨이 · 턱받이 · 자석블록 · PDRN크림 · 골드앰플 · 미백토너 · 글로우세럼 · 분갈이흙 · 헤어밴드 — 발표 11/30~12/01</span>
+    </button><button class="urgent u-cool" data-jump="hire">
+      <span class="u-when">12/01 (화)</span>
+      <span class="u-title">수능 정답 확정 17:00 · 링블 파자마 마감</span>
+      <span class="u-body">캡형 아기물티슈·바쿠불렛 크림도 12/1 마감</span>
+    </button><button class="urgent u-cool" data-jump="hire">
+      <span class="u-when">12/06 (일) 23:00</span>
+      <span class="u-title">스타벅스 청년 바리스타 접수 마감</span>
+      <span class="u-body">자격증 없이 지원 가능 · 2027-01-04 이후 순차 입사</span>
+    </button><button class="urgent u-cool" data-jump="hire">
+      <span class="u-when">12/11 (금)</span>
+      <span class="u-title">수능 성적 통지</span>
+      <span class="u-body">재학생은 학교에서 09:00 이후 · 온라인은 14:00부터</span>
+    </button></div>
+  </section>
+  </div>
+
+  <section class="list" id="list" aria-label="항목 목록">
+    <div class="sec-head"><h2>전체 보기</h2><span class="sec-sub" id="count">—</span></div>
+    <div class="controls">
+      <div class="tabs" role="tablist"><button class="tab is-on" data-cat="all">전체<b>60</b></button><button class="tab" data-cat="hire">채용·입시<b>4</b></button><button class="tab" data-cat="delivery">택배·체험단<b>40</b></button><button class="tab" data-cat="travel">여행·관심사<b>7</b></button><button class="tab" data-cat="blog">블로그·수익화<b>3</b></button><button class="tab" data-cat="point">포인트·쇼핑<b>3</b></button><button class="tab" data-cat="check">확인 필요<b>13</b></button></div>
+      <div class="filters">
+        <div class="chips"><button class="chip-s is-on" data-status="all">전체</button><button class="chip-s" data-status="auto">자동 루틴</button><button class="chip-s" data-status="wait">진행·대기</button><button class="chip-s" data-status="done">완료</button></div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="q" type="search" placeholder="검색 — 예: 파자마, 아고다, PDRN" autocomplete="off">
+        </label>
+      </div>
+    </div>
+
+    <div class="cards" id="cards"><article class="card c-hire" data-cat="hire" data-status="wait" data-needs="0" data-text="스타벅스 청년 바리스타 채용 접수 2026-12-06 23:00 마감 · 2027-01-04 이후 순차 입사 지원 조건 자격증 없이 지원 가능 · 2027년 1월 기준 만 18세 이상 대상 고3 졸업예정자 지원 가능 전형 2026 스타벅스-ja korea 청년 바리스타 채용 접수 마감 2026-12-06(일) 23:00 지원자·전형·매장은 아직 확인되지 않았습니다. 접수 전 매장과 전형을 정해야 합니다. 스타벅스 바리스타 청년채용 딸 채용·입시">
+  <div class="card-head">
+    <span class="cat-tag">채용·입시</span>
+    <span class="dday cool">D-6</span>
+    
+  </div>
+  <h3 class="card-title">스타벅스 청년 바리스타 채용 접수</h3>
+  <p class="card-sub">2026-12-06 23:00 마감 · 2027-01-04 이후 순차 입사</p>
+  <ul class="facts"><li><span class="k">지원 조건</span><span class="v">자격증 없이 지원 가능 · 2027년 1월 기준 만 18세 이상</span></li><li><span class="k">대상</span><span class="v">고3 졸업예정자 지원 가능</span></li><li><span class="k">전형</span><span class="v">2026 스타벅스-JA Korea 청년 바리스타 채용</span></li><li><span class="k">접수 마감</span><span class="v">2026-12-06(일) 23:00</span></li></ul>
+  <p class="card-note">지원자·전형·매장은 아직 확인되지 않았습니다. 접수 전 매장과 전형을 정해야 합니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#스타벅스</span><span class="tag">#바리스타</span><span class="tag">#청년채용</span><span class="tag">#딸</span></span></div>
+</article><article class="card c-hire" data-cat="hire" data-status="wait" data-needs="0" data-text="2027학년도 수능 정답 확정 발표 2026-12-01(화) 17:00 일시 12월 1일 17:00 정답 확정 이의신청 마감 후 확정 정답이 발표됩니다. 수능 정답 2027학년도 채용·입시">
+  <div class="card-head">
+    <span class="cat-tag">채용·입시</span>
+    <span class="dday soon">D-1</span>
+    
+  </div>
+  <h3 class="card-title">2027학년도 수능 정답 확정 발표</h3>
+  <p class="card-sub">2026-12-01(화) 17:00</p>
+  <ul class="facts"><li><span class="k">일시</span><span class="v">12월 1일 17:00 정답 확정</span></li></ul>
+  <p class="card-note">이의신청 마감 후 확정 정답이 발표됩니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#수능</span><span class="tag">#정답</span><span class="tag">#2027학년도</span></span></div>
+</article><article class="card c-hire" data-cat="hire" data-status="wait" data-needs="0" data-text="2027학년도 수능 성적 통지 2026-12-11(금) · 재학생은 학교에서 09:00 이후 재학생 학교에서 09:00 이후 수령 온라인 mycsat.re.kr에서 14:00부터 성적·진학 결과 이야기는 아직 사용자에게서 나오지 않았습니다. 수능 성적통지 채용·입시">
+  <div class="card-head">
+    <span class="cat-tag">채용·입시</span>
+    <span class="dday cool">D-11</span>
+    
+  </div>
+  <h3 class="card-title">2027학년도 수능 성적 통지</h3>
+  <p class="card-sub">2026-12-11(금) · 재학생은 학교에서 09:00 이후</p>
+  <ul class="facts"><li><span class="k">재학생</span><span class="v">학교에서 09:00 이후 수령</span></li><li><span class="k">온라인</span><span class="v">mycsat.re.kr에서 14:00부터</span></li></ul>
+  <p class="card-note">성적·진학 결과 이야기는 아직 사용자에게서 나오지 않았습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#수능</span><span class="tag">#성적통지</span></span></div>
+</article><article class="card c-hire" data-cat="hire" data-status="done" data-needs="0" data-text="ebs 수능 기출 특강 국·영·수 안내 과목별 필수 강의·강 번호·강좌 링크 전달 완료 범위 국어 · 영어 · 수학 기출 강좌 문의가 딸을 위한 것인지는 확인되지 않았습니다. ebs 기출 특강 채용·입시">
+  <div class="card-head">
+    <span class="cat-tag">채용·입시</span>
+    
+    
+  </div>
+  <h3 class="card-title">EBS 수능 기출 특강 국·영·수 안내</h3>
+  <p class="card-sub">과목별 필수 강의·강 번호·강좌 링크 전달 완료</p>
+  <ul class="facts"><li><span class="k">범위</span><span class="v">국어 · 영어 · 수학 기출 강좌</span></li></ul>
+  <p class="card-note">문의가 딸을 위한 것인지는 확인되지 않았습니다.</p>
+  <div class="card-foot"><span class="status s-done">완료</span><span class="tags"><span class="tag">#EBS</span><span class="tag">#기출</span><span class="tag">#특강</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="wait" data-needs="0" data-text="2027년 2월 후쿠오카 인 · 오사카 아웃 (10명) 2/24(수) 인천→후쿠오카 · 2/27~28 오사카 · 2/28 또는 3/1 오사카→김포 인원 10명 (구성은 확인되지 않음) 후쿠오카 숙소 amp flat tenjin minami ii — 2박 601,094원(아고다), 침실 4·침대 5·욕실 1, 후기 7.8 체크인 17:00부터 상태 항공권·숙소 모두 예약 전 오사카 2/27~28 숙소는 아직 찾지 않았습니다. 28일 밤까지 잡으면 2/28 귀국편과 맞지 않습니다. 후쿠오카 오사카 10명 2027-02 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    
+    
+  </div>
+  <h3 class="card-title">2027년 2월 후쿠오카 인 · 오사카 아웃 (10명)</h3>
+  <p class="card-sub">2/24(수) 인천→후쿠오카 · 2/27~28 오사카 · 2/28 또는 3/1 오사카→김포</p>
+  <ul class="facts"><li><span class="k">인원</span><span class="v">10명 (구성은 확인되지 않음)</span></li><li><span class="k">후쿠오카 숙소</span><span class="v">AMP FLAT Tenjin Minami II — 2박 601,094원(아고다), 침실 4·침대 5·욕실 1, 후기 7.8</span></li><li><span class="k">체크인</span><span class="v">17:00부터</span></li><li><span class="k">상태</span><span class="v">항공권·숙소 모두 예약 전</span></li></ul>
+  <p class="card-note">오사카 2/27~28 숙소는 아직 찾지 않았습니다. 28일 밤까지 잡으면 2/28 귀국편과 맞지 않습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#후쿠오카</span><span class="tag">#오사카</span><span class="tag">#10명</span><span class="tag">#2027-02</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="auto" data-needs="0" data-text="매일 09:00 다구간 항공권 특가 확인 대한항공 · 이스타항공 · 진에어 / 인천→후쿠오카 + 오사카→김포 2/28 귀국 최저 이스타 출발 조합 466,802원~ · 제주항공 출발 469,734원~ · 대한항공 13:10 532,100원~ 3/1 귀국 최저 제주항공 출발 517,000원~ · 이스타 532,870원~ · 대한항공 599,100원~ 최근 확인 2026-11-30 09:00 조회 · 기준 운임 변동 없음 기준 성인 1인 · 네이버 항공권 다구간 직항 10명분 총액과 좌석 확보는 별도 확인이 필요합니다. 예약 전 운임을 다시 조회합니다. 항공권 특가 자동루틴 다구간 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    
+    
+  </div>
+  <h3 class="card-title">매일 09:00 다구간 항공권 특가 확인</h3>
+  <p class="card-sub">대한항공 · 이스타항공 · 진에어 / 인천→후쿠오카 + 오사카→김포</p>
+  <ul class="facts"><li><span class="k">2/28 귀국 최저</span><span class="v">이스타 출발 조합 466,802원~ · 제주항공 출발 469,734원~ · 대한항공 13:10 532,100원~</span></li><li><span class="k">3/1 귀국 최저</span><span class="v">제주항공 출발 517,000원~ · 이스타 532,870원~ · 대한항공 599,100원~</span></li><li><span class="k">최근 확인</span><span class="v">2026-11-30 09:00 조회 · 기준 운임 변동 없음</span></li><li><span class="k">기준</span><span class="v">성인 1인 · 네이버 항공권 다구간 직항</span></li></ul>
+  <p class="card-note">10명분 총액과 좌석 확보는 별도 확인이 필요합니다. 예약 전 운임을 다시 조회합니다.</p>
+  <div class="card-foot"><span class="status s-auto">자동 루틴</span><span class="tags"><span class="tag">#항공권</span><span class="tag">#특가</span><span class="tag">#자동루틴</span><span class="tag">#다구간</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="wait" data-needs="1" data-text="아고다 11월 메가세일 코드 — 오늘 23:59 종료 moment08agd 8% · newmoment12 12% moment08agd 해외 호텔 8% 할인 · 최대 us$30 · 전체 회원 newmoment12 호텔 12% 할인 · 최대 us$50 · 아고다 신규 회원 전용 공통 조건 로그인 필수 · 지정 링크로 접속 · &#x27;쿠폰 적용 가능&#x27; 숙소만 · 투숙 2027-06-30까지 유효 2026-11-30 23:59까지 코드를 넣은 실제 할인가는 로그인이 필요해 검증하지 못했습니다. 쓸지 정해 주시면 결제 화면에서 확인합니다. 아고다 할인코드 오늘마감 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    <span class="dday hot">오늘</span>
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">아고다 11월 메가세일 코드 — 오늘 23:59 종료</h3>
+  <p class="card-sub">MOMENT08AGD 8% · NEWMOMENT12 12%</p>
+  <ul class="facts"><li><span class="k">MOMENT08AGD</span><span class="v">해외 호텔 8% 할인 · 최대 US$30 · 전체 회원</span></li><li><span class="k">NEWMOMENT12</span><span class="v">호텔 12% 할인 · 최대 US$50 · 아고다 신규 회원 전용</span></li><li><span class="k">공통 조건</span><span class="v">로그인 필수 · 지정 링크로 접속 · &#x27;쿠폰 적용 가능&#x27; 숙소만 · 투숙 2027-06-30까지</span></li><li><span class="k">유효</span><span class="v">2026-11-30 23:59까지</span></li></ul>
+  <p class="card-note">코드를 넣은 실제 할인가는 로그인이 필요해 검증하지 못했습니다. 쓸지 정해 주시면 결제 화면에서 확인합니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#아고다</span><span class="tag">#할인코드</span><span class="tag">#오늘마감</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="wait" data-needs="1" data-text="여기어때 11월 해외여행 쿠폰팩 — 오늘 23:59 종료 이벤트 26.11.01 ~ 26.11.30 23:59 쿠폰팩 이벤트 기간 내 다운로드·사용 가능 조건 쿠폰마다 할인율·최소 결제금액·적용 숙소가 다르고 구성은 회원마다 다름 같이 끝나는 항공 프로모션 대한항공(11.12~11.30) · 이스타(11.05~11.30) · 파라타(11.01~11.30) 개별 쿠폰의 할인율·한도는 로그인 후에만 보여 확인하지 못했습니다. 여기어때 쿠폰 오늘마감 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    <span class="dday hot">오늘</span>
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">여기어때 11월 해외여행 쿠폰팩 — 오늘 23:59 종료</h3>
+  <p class="card-sub">이벤트 26.11.01 ~ 26.11.30 23:59</p>
+  <ul class="facts"><li><span class="k">쿠폰팩</span><span class="v">이벤트 기간 내 다운로드·사용 가능</span></li><li><span class="k">조건</span><span class="v">쿠폰마다 할인율·최소 결제금액·적용 숙소가 다르고 구성은 회원마다 다름</span></li><li><span class="k">같이 끝나는 항공 프로모션</span><span class="v">대한항공(11.12~11.30) · 이스타(11.05~11.30) · 파라타(11.01~11.30)</span></li></ul>
+  <p class="card-note">개별 쿠폰의 할인율·한도는 로그인 후에만 보여 확인하지 못했습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#여기어때</span><span class="tag">#쿠폰</span><span class="tag">#오늘마감</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="wait" data-needs="1" data-text="오사카 2/27~28 숙소 · 귀국일 결정 2/28(일) 귀국과 3/1(월) 귀국 중 어느 쪽으로 확정할지 2/28 귀국 이스타 조합 466,802원~ / 제주항공 469,734원~ 3/1 귀국 제주항공 517,000원~ / 이스타 532,870원~ 오사카 숙소 아직 미탐색 2/28 귀국이면 2/27 하룻밤만, 3/1 귀국이면 이틀 밤이 필요합니다. 오사카 숙소 귀국편 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">오사카 2/27~28 숙소 · 귀국일 결정</h3>
+  <p class="card-sub">2/28(일) 귀국과 3/1(월) 귀국 중 어느 쪽으로 확정할지</p>
+  <ul class="facts"><li><span class="k">2/28 귀국</span><span class="v">이스타 조합 466,802원~ / 제주항공 469,734원~</span></li><li><span class="k">3/1 귀국</span><span class="v">제주항공 517,000원~ / 이스타 532,870원~</span></li><li><span class="k">오사카 숙소</span><span class="v">아직 미탐색</span></li></ul>
+  <p class="card-note">2/28 귀국이면 2/27 하룻밤만, 3/1 귀국이면 이틀 밤이 필요합니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#오사카</span><span class="tag">#숙소</span><span class="tag">#귀국편</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="done" data-needs="0" data-text="도착 첫날 짐 보관 옵션 정리 2/24 오후 6시 이후 도착 · 숙소 체크인 17:00 crosta 하카타 하카타역 · 09:00~20:00 · 1개 1,000엔/일 ecbo cloak 캐리어 1개 800엔/일 텐진역 코인락커 대형·특대 127칸  짐보관 하카타 텐진 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    
+    
+  </div>
+  <h3 class="card-title">도착 첫날 짐 보관 옵션 정리</h3>
+  <p class="card-sub">2/24 오후 6시 이후 도착 · 숙소 체크인 17:00</p>
+  <ul class="facts"><li><span class="k">Crosta 하카타</span><span class="v">하카타역 · 09:00~20:00 · 1개 1,000엔/일</span></li><li><span class="k">ecbo cloak</span><span class="v">캐리어 1개 800엔/일</span></li><li><span class="k">텐진역</span><span class="v">코인락커 대형·특대 127칸</span></li></ul>
+  
+  <div class="card-foot"><span class="status s-done">완료</span><span class="tags"><span class="tag">#짐보관</span><span class="tag">#하카타</span><span class="tag">#텐진</span></span></div>
+</article><article class="card c-travel" data-cat="travel" data-status="done" data-needs="0" data-text="2월 말 일본 소도시 후보 조사 (사실상 대체) 미야코지마 · 이시가키지마 · 가고시마 · 요나고 미야코지마 2/25 직항 매진 → 2/24~26 직항 왕복 398,200원~(kb 371,600원~) 이시가키지마 2/27 복편 직항 없음 · 2/25~28 3박 689,700원~ 가고시마 2/25~27 직항 왕복 398,500원~ 요나고 2월 최저 1℃ / 최고 9℃ 선호 도시·출발 공항·인원 답이 없어 11-28의 10명 일정으로 대체된 것으로 보입니다. 소도시 미야코지마 이시가키 가고시마 요나고 여행·관심사">
+  <div class="card-head">
+    <span class="cat-tag">여행·관심사</span>
+    
+    
+  </div>
+  <h3 class="card-title">2월 말 일본 소도시 후보 조사 (사실상 대체)</h3>
+  <p class="card-sub">미야코지마 · 이시가키지마 · 가고시마 · 요나고</p>
+  <ul class="facts"><li><span class="k">미야코지마</span><span class="v">2/25 직항 매진 → 2/24~26 직항 왕복 398,200원~(KB 371,600원~)</span></li><li><span class="k">이시가키지마</span><span class="v">2/27 복편 직항 없음 · 2/25~28 3박 689,700원~</span></li><li><span class="k">가고시마</span><span class="v">2/25~27 직항 왕복 398,500원~</span></li><li><span class="k">요나고</span><span class="v">2월 최저 1℃ / 최고 9℃</span></li></ul>
+  <p class="card-note">선호 도시·출발 공항·인원 답이 없어 11-28의 10명 일정으로 대체된 것으로 보입니다.</p>
+  <div class="card-foot"><span class="status s-done">완료</span><span class="tags"><span class="tag">#소도시</span><span class="tag">#미야코지마</span><span class="tag">#이시가키</span><span class="tag">#가고시마</span><span class="tag">#요나고</span></span></div>
+</article><article class="card c-blog" data-cat="blog" data-status="done" data-needs="0" data-text="블로그 클립 영상 26편 임시저장 완료 공개 글 26개 전수 · 1080×1920 세로 14~20초 mp4 대상 blog.naver.com/daily_archive88 공개 글 26개 상태 모두 임시저장(작성중) — 발행하지 않음 제작 2026-11-29 12:41~13:23 발행은 아직 하지 않았습니다. 올릴지 정해 주시면 순서대로 올립니다. 클립 영상 임시저장 블로그·수익화">
+  <div class="card-head">
+    <span class="cat-tag">블로그·수익화</span>
+    
+    
+  </div>
+  <h3 class="card-title">블로그 클립 영상 26편 임시저장 완료</h3>
+  <p class="card-sub">공개 글 26개 전수 · 1080×1920 세로 14~20초 MP4</p>
+  <ul class="facts"><li><span class="k">대상</span><span class="v">blog.naver.com/daily_archive88 공개 글 26개</span></li><li><span class="k">상태</span><span class="v">모두 임시저장(작성중) — 발행하지 않음</span></li><li><span class="k">제작</span><span class="v">2026-11-29 12:41~13:23</span></li></ul>
+  <p class="card-note">발행은 아직 하지 않았습니다. 올릴지 정해 주시면 순서대로 올립니다.</p>
+  <div class="card-foot"><span class="status s-done">완료</span><span class="tags"><span class="tag">#클립</span><span class="tag">#영상</span><span class="tag">#임시저장</span></span></div>
+</article><article class="card c-blog" data-cat="blog" data-status="auto" data-needs="0" data-text="네이버 블로그 서로이웃 신청 (매일 10:30) 누적 24명 신청 완료 · 11/29 12명 + 11/30 12명 계정 daily_archive88 · 기본 그룹 11/29 12명 (r_iho_ · suni_home · bae_316 외 9명) 11/30 12명 (pinseyou · daily_yaa · roal__ 외 9명) 인사말 맛집·카페와 생활용품 솔직 리뷰 기록, 서로이웃 소통 문구 고정 같은 id는 다시 신청하지 않습니다. 수락 전이면 &#x27;이웃신청중&#x27;으로 표시됩니다. 서로이웃 이웃 자동루틴 블로그·수익화">
+  <div class="card-head">
+    <span class="cat-tag">블로그·수익화</span>
+    
+    
+  </div>
+  <h3 class="card-title">네이버 블로그 서로이웃 신청 (매일 10:30)</h3>
+  <p class="card-sub">누적 24명 신청 완료 · 11/29 12명 + 11/30 12명</p>
+  <ul class="facts"><li><span class="k">계정</span><span class="v">daily_archive88 · 기본 그룹</span></li><li><span class="k">11/29</span><span class="v">12명 (r_iho_ · suni_home · bae_316 외 9명)</span></li><li><span class="k">11/30</span><span class="v">12명 (pinseyou · daily_yaa · roal__ 외 9명)</span></li><li><span class="k">인사말</span><span class="v">맛집·카페와 생활용품 솔직 리뷰 기록, 서로이웃 소통 문구 고정</span></li></ul>
+  <p class="card-note">같은 ID는 다시 신청하지 않습니다. 수락 전이면 &#x27;이웃신청중&#x27;으로 표시됩니다.</p>
+  <div class="card-foot"><span class="status s-auto">자동 루틴</span><span class="tags"><span class="tag">#서로이웃</span><span class="tag">#이웃</span><span class="tag">#자동루틴</span></span></div>
+</article><article class="card c-blog" data-cat="blog" data-status="wait" data-needs="1" data-text="쿠팡 파트너스 첫 링크 글 · 최종 승인 파트너스 id af3593232 · 블로그 링크 추가완료 등록 채널 https://blog.naver.com/daily_archive88 (추가완료) 남은 단계 블로그에 첫 파트너스 링크 글 게시 → 스크린샷 업로드로 최종 승인 정산 누계 수익 1만 원 이상이면 매월 15일 결제정보 입력란 활성화 첫 글을 올리면 링크와 스크린샷으로 승인까지 진행할 수 있습니다. 쿠팡파트너스 수익 승인 블로그·수익화">
+  <div class="card-head">
+    <span class="cat-tag">블로그·수익화</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">쿠팡 파트너스 첫 링크 글 · 최종 승인</h3>
+  <p class="card-sub">파트너스 ID AF3593232 · 블로그 링크 추가완료</p>
+  <ul class="facts"><li><span class="k">등록 채널</span><span class="v">https://Blog.naver.com/daily_archive88 (추가완료)</span></li><li><span class="k">남은 단계</span><span class="v">블로그에 첫 파트너스 링크 글 게시 → 스크린샷 업로드로 최종 승인</span></li><li><span class="k">정산</span><span class="v">누계 수익 1만 원 이상이면 매월 15일 결제정보 입력란 활성화</span></li></ul>
+  <p class="card-note">첫 글을 올리면 링크와 스크린샷으로 승인까지 진행할 수 있습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#쿠팡파트너스</span><span class="tag">#수익</span><span class="tag">#승인</span></span></div>
+</article><article class="card c-point" data-cat="point" data-status="auto" data-needs="1" data-text="네이버페이 매일 10:00 포인트 적립 11/29 138원 → 528원 (+390원) · 11/30은 qr 재로그인 대기 11/29 결과 즉시적립 27건 390원 — 15원 24건 + 10원 3건 현재 잔액 528원 (이벤트 390 + 머니 122 + 구매 16) 11/30 10:00 실행에서 로그인 풀림 → qr 재로그인 필요(만료) 계정 neuromin(쇼핑용) · daily_archive88은 절대 사용하지 않음 럭키볼·브랜드 뽑기는 앱에서만 가능합니다. 카드·보험·대출·구독은 하지 않습니다. 네이버페이 포인트 자동루틴 qr 포인트·쇼핑">
+  <div class="card-head">
+    <span class="cat-tag">포인트·쇼핑</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">네이버페이 매일 10:00 포인트 적립</h3>
+  <p class="card-sub">11/29 138원 → 528원 (+390원) · 11/30은 QR 재로그인 대기</p>
+  <ul class="facts"><li><span class="k">11/29 결과</span><span class="v">즉시적립 27건 390원 — 15원 24건 + 10원 3건</span></li><li><span class="k">현재 잔액</span><span class="v">528원 (이벤트 390 + 머니 122 + 구매 16)</span></li><li><span class="k">11/30</span><span class="v">10:00 실행에서 로그인 풀림 → QR 재로그인 필요(만료)</span></li><li><span class="k">계정</span><span class="v">neuromin(쇼핑용) · daily_archive88은 절대 사용하지 않음</span></li></ul>
+  <p class="card-note">럭키볼·브랜드 뽑기는 앱에서만 가능합니다. 카드·보험·대출·구독은 하지 않습니다.</p>
+  <div class="card-foot"><span class="status s-auto">자동 루틴</span><span class="tags"><span class="tag">#네이버페이</span><span class="tag">#포인트</span><span class="tag">#자동루틴</span><span class="tag">#QR</span></span></div>
+</article><article class="card c-point" data-cat="point" data-status="done" data-needs="0" data-text="쿠팡 구매 후기 19건 등록 완료 리뷰 116건 → 135건 · 랭킹 점수 920점 → 1,009점 등록 19건 / 19건 (모두 별점 5점) 남은 작성 0건 — &#x27;작성가능한 구매후기가 없습니다&#x27; 기타 쿠팡 일반 후기는 포인트 적립 없음  쿠팡 구매후기 리뷰 포인트·쇼핑">
+  <div class="card-head">
+    <span class="cat-tag">포인트·쇼핑</span>
+    
+    
+  </div>
+  <h3 class="card-title">쿠팡 구매 후기 19건 등록 완료</h3>
+  <p class="card-sub">리뷰 116건 → 135건 · 랭킹 점수 920점 → 1,009점</p>
+  <ul class="facts"><li><span class="k">등록</span><span class="v">19건 / 19건 (모두 별점 5점)</span></li><li><span class="k">남은 작성</span><span class="v">0건 — &#x27;작성가능한 구매후기가 없습니다&#x27;</span></li><li><span class="k">기타</span><span class="v">쿠팡 일반 후기는 포인트 적립 없음</span></li></ul>
+  
+  <div class="card-foot"><span class="status s-done">완료</span><span class="tags"><span class="tag">#쿠팡</span><span class="tag">#구매후기</span><span class="tag">#리뷰</span></span></div>
+</article><article class="card c-point" data-cat="point" data-status="wait" data-needs="0" data-text="네이버페이 럭키볼 당첨확인 (앱 전용) 11/29 받은 볼 1개 · 오늘 11:59까지 당첨확인 규칙 오전 11시 이전 수령 볼은 당일 11:59, 이후 수령 볼은 다음 날 11:59까지 경로 npay 앱 → 럭키볼 (웹 불가) 오늘 11:59가 지났습니다. 남은 볼은 자동 소멸되어 복구되지 않습니다. 럭키볼 앱전용 포인트·쇼핑">
+  <div class="card-head">
+    <span class="cat-tag">포인트·쇼핑</span>
+    <span class="dday hot">오늘</span>
+    
+  </div>
+  <h3 class="card-title">네이버페이 럭키볼 당첨확인 (앱 전용)</h3>
+  <p class="card-sub">11/29 받은 볼 1개 · 오늘 11:59까지 당첨확인</p>
+  <ul class="facts"><li><span class="k">규칙</span><span class="v">오전 11시 이전 수령 볼은 당일 11:59, 이후 수령 볼은 다음 날 11:59까지</span></li><li><span class="k">경로</span><span class="v">Npay 앱 → 럭키볼 (웹 불가)</span></li></ul>
+  <p class="card-note">오늘 11:59가 지났습니다. 남은 볼은 자동 소멸되어 복구되지 않습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#럭키볼</span><span class="tag">#앱전용</span></span></div>
+</article><article class="card c-delivery" data-cat="delivery" data-status="wait" data-needs="1" data-text="미블(mrblog.net) 휴대폰 문자인증 대기 가입 폼은 채워졌고 인증번호 단계에서 멈춤 아이디 daily_archive88 / 오정민 / 닉네임 dai 후보 배송형 다수 — 상당수는 선결제 후 페이백이라 제외 인증번호를 받으실 수 있을 때 알려 주시면 바로 가입과 신청을 진행합니다. 미블 문자인증 택배·체험단">
+  <div class="card-head">
+    <span class="cat-tag">택배·체험단</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">미블(mrblog.net) 휴대폰 문자인증 대기</h3>
+  <p class="card-sub">가입 폼은 채워졌고 인증번호 단계에서 멈춤</p>
+  <ul class="facts"><li><span class="k">아이디</span><span class="v">daily_archive88 / 오정민 / 닉네임 dai</span></li><li><span class="k">후보</span><span class="v">배송형 다수 — 상당수는 선결제 후 페이백이라 제외</span></li></ul>
+  <p class="card-note">인증번호를 받으실 수 있을 때 알려 주시면 바로 가입과 신청을 진행합니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#미블</span><span class="tag">#문자인증</span></span></div>
+</article><article class="card c-delivery" data-cat="delivery" data-status="wait" data-needs="1" data-text="서울오빠(seoulouba.co.kr) 휴대폰 인증 대기 가입 완료 · 정보수정에서 연락처 인증을 해야 신청 가능 닉네임 dai14 · 블로그 url 확인 완료 후보 네시픽 글로우 버블 토너(179/27) · 티뚜르 컨실러(170/5) · 포항 과메기(424/10) 등 인증번호 한 번이면 신청까지 이어갈 수 있습니다. 서울오빠 문자인증 택배·체험단">
+  <div class="card-head">
+    <span class="cat-tag">택배·체험단</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">서울오빠(seoulouba.co.kr) 휴대폰 인증 대기</h3>
+  <p class="card-sub">가입 완료 · 정보수정에서 연락처 인증을 해야 신청 가능</p>
+  <ul class="facts"><li><span class="k">닉네임</span><span class="v">dai14 · 블로그 URL 확인 완료</span></li><li><span class="k">후보</span><span class="v">네시픽 글로우 버블 토너(179/27) · 티뚜르 컨실러(170/5) · 포항 과메기(424/10) 등</span></li></ul>
+  <p class="card-note">인증번호 한 번이면 신청까지 이어갈 수 있습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#서울오빠</span><span class="tag">#문자인증</span></span></div>
+</article><article class="card c-delivery" data-cat="delivery" data-status="wait" data-needs="1" data-text="링블(ringble.co.kr) 가입 방식 결정 — 파자마 12/1 마감 네이버 로그인이 없어 아이디·비밀번호를 새로 만들어야 함 캠페인 남녀공용 소프트웜 피치기모 오픈 파자마 세트 — 신청 186 / 모집 2, 마감 12.01, 발표 12.02 가입 휴대폰 본인인증 없음 · 아이디·비밀번호·주소 입력 미션 사진 10장↑, 1,000자↑, 키·몸무게·착용 사이즈 필수 쓸 비밀번호를 정해 주시면 바로 가입해 신청합니다(마감 12/1). 링블 파자마 가입 택배·체험단">
+  <div class="card-head">
+    <span class="cat-tag">택배·체험단</span>
+    <span class="dday soon">D-1</span>
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">링블(ringble.co.kr) 가입 방식 결정 — 파자마 12/1 마감</h3>
+  <p class="card-sub">네이버 로그인이 없어 아이디·비밀번호를 새로 만들어야 함</p>
+  <ul class="facts"><li><span class="k">캠페인</span><span class="v">남녀공용 소프트웜 피치기모 오픈 파자마 세트 — 신청 186 / 모집 2, 마감 12.01, 발표 12.02</span></li><li><span class="k">가입</span><span class="v">휴대폰 본인인증 없음 · 아이디·비밀번호·주소 입력</span></li><li><span class="k">미션</span><span class="v">사진 10장↑, 1,000자↑, 키·몸무게·착용 사이즈 필수</span></li></ul>
+  <p class="card-note">쓸 비밀번호를 정해 주시면 바로 가입해 신청합니다(마감 12/1).</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#링블</span><span class="tag">#파자마</span><span class="tag">#가입</span></span></div>
+</article><article class="card c-delivery" data-cat="delivery" data-status="wait" data-needs="1" data-text="데일리뷰(dailyview.kr) 가입 진입 실패 첫 화면 공지 레이어 팝업이 닫히지 않아 회원가입 화면에 못 들어감 후보 la갈비 302/10 · 생새우살 · 닭칼국수 · 샤워헤드 · 장난감 바구니(0~3세) 등 상태 재시도 필요 다음 실행에서 팝업을 우회해 다시 시도할 수 있습니다. 데일리뷰 팝업 택배·체험단">
+  <div class="card-head">
+    <span class="cat-tag">택배·체험단</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">데일리뷰(dailyview.kr) 가입 진입 실패</h3>
+  <p class="card-sub">첫 화면 공지 레이어 팝업이 닫히지 않아 회원가입 화면에 못 들어감</p>
+  <ul class="facts"><li><span class="k">후보</span><span class="v">LA갈비 302/10 · 생새우살 · 닭칼국수 · 샤워헤드 · 장난감 바구니(0~3세) 등</span></li><li><span class="k">상태</span><span class="v">재시도 필요</span></li></ul>
+  <p class="card-note">다음 실행에서 팝업을 우회해 다시 시도할 수 있습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#데일리뷰</span><span class="tag">#팝업</span></span></div>
+</article><article class="card c-delivery" data-cat="delivery" data-status="wait" data-needs="1" data-text="체험단 사이트 13곳 아직 확인 못 함 가보자 · 클립뷰 · 파블로 · 체험뷰 · 아싸뷰 · 구구다스 외 확인 완료 디너의여왕 · 리뷰플레이스 · 택배의여왕 · 포블로그 (6건 신청) 대상 아님 파인앳플(서비스 종료) · 스토리앤미디어(대행사) · 놀러와체험단(방문형) · 모움베스트(접속 오류) 이어서 돌릴지 알려 주시면 무료 배송형만 골라 신청합니다. 체험단 사이트 미탐색 택배·체험단">
+  <div class="card-head">
+    <span class="cat-tag">택배·체험단</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">체험단 사이트 13곳 아직 확인 못 함</h3>
+  <p class="card-sub">가보자 · 클립뷰 · 파블로 · 체험뷰 · 아싸뷰 · 구구다스 외</p>
+  <ul class="facts"><li><span class="k">확인 완료</span><span class="v">디너의여왕 · 리뷰플레이스 · 택배의여왕 · 포블로그 (6건 신청)</span></li><li><span class="k">대상 아님</span><span class="v">파인앳플(서비스 종료) · 스토리앤미디어(대행사) · 놀러와체험단(방문형) · 모움베스트(접속 오류)</span></li></ul>
+  <p class="card-note">이어서 돌릴지 알려 주시면 무료 배송형만 골라 신청합니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#체험단</span><span class="tag">#사이트</span><span class="tag">#미탐색</span></span></div>
+</article><article class="card c-check" data-cat="check" data-status="wait" data-needs="1" data-text="안 쓰는 사이트 탈퇴 — 메일 연결 대기 가입 내역을 찾으려면 네이버 메일·gmail 연결이 필요 필요 naver_mail 또는 google_workspace.mail 연결 카드 응답 대안 탈퇴할 사이트 이름을 직접 알려 주셔도 됩니다 e프라이버시 클린서비스로 한 번에 조회하는 방법도 있습니다. 탈퇴 메일연결 확인 필요">
+  <div class="card-head">
+    <span class="cat-tag">확인 필요</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">안 쓰는 사이트 탈퇴 — 메일 연결 대기</h3>
+  <p class="card-sub">가입 내역을 찾으려면 네이버 메일·Gmail 연결이 필요</p>
+  <ul class="facts"><li><span class="k">필요</span><span class="v">naver_mail 또는 google_workspace.mail 연결 카드 응답</span></li><li><span class="k">대안</span><span class="v">탈퇴할 사이트 이름을 직접 알려 주셔도 됩니다</span></li></ul>
+  <p class="card-note">e프라이버시 클린서비스로 한 번에 조회하는 방법도 있습니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#탈퇴</span><span class="tag">#메일연결</span></span></div>
+</article><article class="card c-check" data-cat="check" data-status="wait" data-needs="1" data-text="jenn(@jenn) 님과의 관계 확인 2026-11-17 친구 요청을 수락해 두 피클이 대화할 수 있는 상태 상태 관계·공유 설정 답을 기다리는 중 어떤 사이인지 알려 주시면 말투와 공유 범위를 맞춥니다. jenn 친구 공유설정 확인 필요">
+  <div class="card-head">
+    <span class="cat-tag">확인 필요</span>
+    
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">jenn(@jenn) 님과의 관계 확인</h3>
+  <p class="card-sub">2026-11-17 친구 요청을 수락해 두 피클이 대화할 수 있는 상태</p>
+  <ul class="facts"><li><span class="k">상태</span><span class="v">관계·공유 설정 답을 기다리는 중</span></li></ul>
+  <p class="card-note">어떤 사이인지 알려 주시면 말투와 공유 범위를 맞춥니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#jenn</span><span class="tag">#친구</span><span class="tag">#공유설정</span></span></div>
+</article><article class="card c-check" data-cat="check" data-status="wait" data-needs="1" data-text="네이버페이 neuromin qr 재로그인 11/30 10:00 적립 실행에서 로그인이 풀려 qr이 만료됨 필요 네이버 앱 → 렌즈 → qr 스캔 → 화면 숫자 선택 qr browser/npay-qr-neuromin-2026-11-30-100420.png (숫자 37, 만료) 다음 다시 열어 새 qr을 만들어 드립니다 재로그인만 되면 오늘 적립을 바로 이어서 마칩니다. 네이버페이 qr 로그인 확인 필요">
+  <div class="card-head">
+    <span class="cat-tag">확인 필요</span>
+    <span class="dday hot">오늘</span>
+    <span class="need">답 필요</span>
+  </div>
+  <h3 class="card-title">네이버페이 neuromin QR 재로그인</h3>
+  <p class="card-sub">11/30 10:00 적립 실행에서 로그인이 풀려 QR이 만료됨</p>
+  <ul class="facts"><li><span class="k">필요</span><span class="v">네이버 앱 → 렌즈 → QR 스캔 → 화면 숫자 선택</span></li><li><span class="k">QR</span><span class="v">browser/npay-qr-neuromin-2026-11-30-100420.png (숫자 37, 만료)</span></li><li><span class="k">다음</span><span class="v">다시 열어 새 QR을 만들어 드립니다</span></li></ul>
+  <p class="card-note">재로그인만 되면 오늘 적립을 바로 이어서 마칩니다.</p>
+  <div class="card-foot"><span class="status s-wait">진행·대기</span><span class="tags"><span class="tag">#네이버페이</span><span class="tag">#QR</span><span class="tag">#로그인</span></span></div>
+</article></div>
+
+    <div class="panel" id="trialPanel">
+      <div class="panel-head">
+        <div>
+          <h3>체험단 신청 35건</h3>
+          <p>무료 배송형만 · 선구매·페이백·대여·떡·이유식 제외 · 사이트별로 접어 볼 수 있어요</p>
+        </div>
+        <div class="panel-tools">
+          <button type="button" data-expand="1">전체 펼치기</button>
+          <button type="button" data-expand="0">모두 접기</button>
+        </div>
+      </div>
+      <div class="site-list"><details class="site" open>
+    <summary><span class="site-name">클라우드리뷰</span><span class="site-host">cloudreview.co.kr</span><span class="site-count">21</span></summary>
+    <div class="rows"><div class="row" data-text="고기 연육제 1kg + 원고료 1만원 식품 15,400원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">1</span><span class="pname">고기 연육제 1kg + 원고료 1만원</span><span class="val">15,400원</span></div>
+      <div class="row-meta"><span class="r-cat">식품</span><span>모집 10 / 37</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span></div>
+    </div><div class="row" data-text="어르신을 위한 학습지 12월호 생활 8,600원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">2</span><span class="pname">어르신을 위한 학습지 12월호</span><span class="val">8,600원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 11</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span></div>
+    </div><div class="row" data-text="로고 라벨 스티커 3장 생활 14,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">3</span><span class="pname">로고 라벨 스티커 3장</span><span class="val">14,000원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 22</span><span>마감 12.03</span><span class="r-ann">발표 12.04</span></div>
+    </div><div class="row" data-text="홍삼선물세트 2.5g×60포 식품 99,000원 클라우드리뷰 구매평+블로그">
+      <div class="row-main"><span class="idx">4</span><span class="pname">홍삼선물세트 2.5g×60포</span><span class="val">99,000원</span></div>
+      <div class="row-meta"><span class="r-cat">식품</span><span>모집 100 / 250</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span><span class="r-tag">구매평+블로그</span></div>
+    </div><div class="row" data-text="차량용 재떨이 생활 27,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">5</span><span class="pname">차량용 재떨이</span><span class="val">27,000원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 25</span><span>마감 11.30</span><span class="r-ann">발표 12.01</span></div>
+    </div><div class="row" data-text="새치커버 염색샴푸 뷰티 25,600원 클라우드리뷰 구매평+블로그">
+      <div class="row-main"><span class="idx">6</span><span class="pname">새치커버 염색샴푸</span><span class="val">25,600원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 42</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span><span class="r-tag">구매평+블로그</span></div>
+    </div><div class="row" data-text="엽서 선물세트 생활 17,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">7</span><span class="pname">엽서 선물세트</span><span class="val">17,000원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 5 / 22</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span></div>
+    </div><div class="row" data-text="분갈이흙 30l 생활 13,200원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">8</span><span class="pname">분갈이흙 30L</span><span class="val">13,200원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 47</span><span>마감 11.29</span><span class="r-ann">발표 11.30</span></div>
+    </div><div class="row" data-text="헤어밴드 머리보호대 생활 8,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">9</span><span class="pname">헤어밴드 머리보호대</span><span class="val">8,000원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 46</span><span>마감 11.29</span><span class="r-ann">발표 11.30</span></div>
+    </div><div class="row" data-text="흔적 없는 만능점착제 set 생활 13,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">10</span><span class="pname">흔적 없는 만능점착제 SET</span><span class="val">13,000원</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 46</span><span>마감 12.02</span><span class="r-ann">발표 12.03</span></div>
+    </div><div class="row" data-text="일회용 턱받이 10장 유아 11,300원 클라우드리뷰 0~3세 여아">
+      <div class="row-main"><span class="idx">11</span><span class="pname">일회용 턱받이 10장</span><span class="val">11,300원</span></div>
+      <div class="row-meta"><span class="r-cat">유아</span><span>모집 10 / 56</span><span>마감 11.30</span><span class="r-ann">발표 12.01</span><span class="r-tag">0~3세 여아</span></div>
+    </div><div class="row" data-text="캡형 아기물티슈 80매×10팩 유아 16,400원 클라우드리뷰 0~3세 여아">
+      <div class="row-main"><span class="idx">12</span><span class="pname">캡형 아기물티슈 80매×10팩</span><span class="val">16,400원</span></div>
+      <div class="row-meta"><span class="r-cat">유아</span><span>모집 10 / 339</span><span>마감 12.01</span><span class="r-ann">발표 12.02</span><span class="r-tag">0~3세 여아</span></div>
+    </div><div class="row" data-text="자석 블록 유아 63,000원 클라우드리뷰 0~3세 여아">
+      <div class="row-main"><span class="idx">13</span><span class="pname">자석 블록</span><span class="val">63,000원</span></div>
+      <div class="row-meta"><span class="r-cat">유아</span><span>모집 10 / 229</span><span>마감 11.30</span><span class="r-ann">발표 12.01</span><span class="r-tag">0~3세 여아</span></div>
+    </div><div class="row" data-text="진정 pdrn 크림 50ml 뷰티 38,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">14</span><span class="pname">진정 PDRN 크림 50ml</span><span class="val">38,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 79</span><span>마감 11.30</span><span class="r-ann">발표 12.01</span></div>
+    </div><div class="row" data-text="글로우 미스트 100ml 뷰티 24,800원 클라우드리뷰 식물성 pdrn">
+      <div class="row-main"><span class="idx">15</span><span class="pname">글로우 미스트 100ml</span><span class="val">24,800원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 104</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span><span class="r-tag">식물성 PDRN</span></div>
+    </div><div class="row" data-text="골드 앰플 60ml 뷰티 33,000원 클라우드리뷰 구매평+블로그·무통장">
+      <div class="row-main"><span class="idx">16</span><span class="pname">골드 앰플 60ml</span><span class="val">33,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 133</span><span>마감 11.29</span><span class="r-ann">발표 11.30</span><span class="r-tag">구매평+블로그·무통장</span></div>
+    </div><div class="row" data-text="안면홍조 비타민p 세라마이드 크림 50g 뷰티 24,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">17</span><span class="pname">안면홍조 비타민P 세라마이드 크림 50g</span><span class="val">24,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 5 / 61</span><span>마감 12.08</span><span class="r-ann">발표 12.09</span></div>
+    </div><div class="row" data-text="비타민 바디워시 500ml 뷰티 30,000원 클라우드리뷰 구매평+블로그">
+      <div class="row-main"><span class="idx">18</span><span class="pname">비타민 바디워시 500ml</span><span class="val">30,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 224</span><span>마감 12.02</span><span class="r-ann">발표 12.03</span><span class="r-tag">구매평+블로그</span></div>
+    </div><div class="row" data-text="글로우 세럼 (하루나) 뷰티 26,500원 클라우드리뷰 자사몰 구매평">
+      <div class="row-main"><span class="idx">19</span><span class="pname">글로우 세럼 (하루나)</span><span class="val">26,500원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 40 / 71</span><span>마감 11.30</span><span class="r-ann">발표 12.07</span><span class="r-tag">자사몰 구매평</span></div>
+    </div><div class="row" data-text="미백 토너 150ml 뷰티 38,000원 클라우드리뷰 구매평+블로그·무통장">
+      <div class="row-main"><span class="idx">20</span><span class="pname">미백 토너 150ml</span><span class="val">38,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 84</span><span>마감 11.29</span><span class="r-ann">발표 11.30</span><span class="r-tag">구매평+블로그·무통장</span></div>
+    </div><div class="row" data-text="립 글로우 밤 11.5g 뷰티 16,000원 클라우드리뷰 ">
+      <div class="row-main"><span class="idx">21</span><span class="pname">립 글로우 밤 11.5g</span><span class="val">16,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 5 / 106</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span></div>
+    </div></div>
+  </details><details class="site" open>
+    <summary><span class="site-name">리뷰노트</span><span class="site-host">reviewnote.co.kr</span><span class="site-count">8</span></summary>
+    <div class="rows"><div class="row" data-text="[재택] 아이엠듀 스위벨라 가습기 가습기 36,000원 리뷰노트 사진 15장·1,000자">
+      <div class="row-main"><span class="idx">1</span><span class="pname">[재택] 아이엠듀 스위벨라 가습기</span><span class="val">36,000원</span></div>
+      <div class="row-meta"><span class="r-cat">가습기</span><span>모집 20 / 839</span><span>마감 12.04</span><span class="r-ann">발표 12.05</span><span class="r-tag">사진 15장·1,000자</span></div>
+    </div><div class="row" data-text="[재택] 헤프 hehf pdrn 시트마스크팩 5매입 뷰티 — 리뷰노트 ">
+      <div class="row-main"><span class="idx">2</span><span class="pname">[재택] 헤프 HEHF PDRN 시트마스크팩 5매입</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 20 / 273</span><span>마감 12.04</span><span class="r-ann">발표 12.05</span></div>
+    </div><div class="row" data-text="[재택] 루네코스메틱 비타민c 원크리닉 헤어팩 1000ml 뷰티 — 리뷰노트 ">
+      <div class="row-main"><span class="idx">3</span><span class="pname">[재택] 루네코스메틱 비타민C 원크리닉 헤어팩 1000ml</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 405</span><span>마감 12.07</span><span class="r-ann">발표 12.08</span></div>
+    </div><div class="row" data-text="[재택] 비오진 리프트 업 글로우 쿠션 21호 뷰티 52,000원 리뷰노트 ">
+      <div class="row-main"><span class="idx">4</span><span class="pname">[재택] 비오진 리프트 업 글로우 쿠션 21호</span><span class="val">52,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 50 / 436</span><span>마감 12.03</span><span class="r-ann">발표 12.04</span></div>
+    </div><div class="row" data-text="[재택] oydk 미백 주름개선크림 한달분 뷰티 49,000원 리뷰노트 ">
+      <div class="row-main"><span class="idx">5</span><span class="pname">[재택] Oydk 미백 주름개선크림 한달분</span><span class="val">49,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 30 / 452</span><span>마감 12.03</span><span class="r-ann">발표 12.04</span></div>
+    </div><div class="row" data-text="[재택] 비오진 톤업선크림 뷰티 14,900원 리뷰노트 ">
+      <div class="row-main"><span class="idx">6</span><span class="pname">[재택] 비오진 톤업선크림</span><span class="val">14,900원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 30 / 398</span><span>마감 12.06</span><span class="r-ann">발표 12.07</span></div>
+    </div><div class="row" data-text="[재택] stemcera 톤업크림 50ml 뷰티 58,000원 리뷰노트 ">
+      <div class="row-main"><span class="idx">7</span><span class="pname">[재택] STEMCERA 톤업크림 50ml</span><span class="val">58,000원</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 50 / 328</span><span>마감 12.06</span><span class="dim">발표 미정</span></div>
+    </div><div class="row" data-text="[재택] 티를 바디워시 뷰티 — 리뷰노트 사용자 요청 추가">
+      <div class="row-main"><span class="idx">8</span><span class="pname">[재택] 티를 바디워시</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 5 / 607</span><span>마감 12.05</span><span class="r-ann">발표 12.06</span><span class="r-tag">사용자 요청 추가</span></div>
+    </div></div>
+  </details><details class="site" open>
+    <summary><span class="site-name">디너의여왕</span><span class="site-host">dinnerqueen.net</span><span class="site-count">2</span></summary>
+    <div class="rows"><div class="row" data-text="[안심농] 유자할배빵 0차 (12구) 식품 — 디너의여왕 블로그 800자·사진 15장">
+      <div class="row-main"><span class="idx">1</span><span class="pname">[안심농] 유자할배빵 0차 (12구)</span></div>
+      <div class="row-meta"><span class="r-cat">식품</span><span>모집 10 / 572</span><span>마감 12.02</span><span class="r-ann">발표 12.04</span><span class="r-tag">블로그 800자·사진 15장</span></div>
+    </div><div class="row" data-text="[고집식품] 한우 사골 설렁탕 0차 (500g×3) 식품 — 디너의여왕 ">
+      <div class="row-main"><span class="idx">2</span><span class="pname">[고집식품] 한우 사골 설렁탕 0차 (500g×3)</span></div>
+      <div class="row-meta"><span class="r-cat">식품</span><span>모집 10 / 921</span><span>마감 12.02</span><span class="r-ann">발표 12.03</span></div>
+    </div></div>
+  </details><details class="site" open>
+    <summary><span class="site-name">리뷰플레이스</span><span class="site-host">reviewplace.co.kr</span><span class="site-count">2</span></summary>
+    <div class="rows"><div class="row" data-text="잘풀리는집 고농축 캡슐세제 30개입 생활 — 리뷰플레이스 2차 활용 동의">
+      <div class="row-main"><span class="idx">1</span><span class="pname">잘풀리는집 고농축 캡슐세제 30개입</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 136</span><span>마감 12.02</span><span class="r-ann">발표 12.03</span><span class="r-tag">2차 활용 동의</span></div>
+    </div><div class="row" data-text="바쿠불렛 링클케어 벨벳 크림 2차 뷰티 — 리뷰플레이스 2차 활용 동의">
+      <div class="row-main"><span class="idx">2</span><span class="pname">바쿠불렛 링클케어 벨벳 크림 2차</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 25 / 62</span><span>마감 12.01</span><span class="r-ann">발표 12.02</span><span class="r-tag">2차 활용 동의</span></div>
+    </div></div>
+  </details><details class="site" open>
+    <summary><span class="site-name">택배의여왕</span><span class="site-host">tqueens.net</span><span class="site-count">1</span></summary>
+    <div class="rows"><div class="row" data-text="[잘록] 이내 글로우 래디언스 톤업 크림 1차 뷰티 — 택배의여왕 ">
+      <div class="row-main"><span class="idx">1</span><span class="pname">[잘록] 이내 글로우 래디언스 톤업 크림 1차</span></div>
+      <div class="row-meta"><span class="r-cat">뷰티</span><span>모집 10 / 125</span><span>마감 12.03</span><span class="r-ann">발표 12.04</span></div>
+    </div></div>
+  </details><details class="site" open>
+    <summary><span class="site-name">포블로그</span><span class="site-host">4blog.net</span><span class="site-count">1</span></summary>
+    <div class="rows"><div class="row" data-text="[제품] 바디허벌즈 천연 샴푸 &amp; 샤워젤 생활 — 포블로그 리뷰 12.07~12.20">
+      <div class="row-main"><span class="idx">1</span><span class="pname">[제품] 바디허벌즈 천연 샴푸 &amp; 샤워젤</span></div>
+      <div class="row-meta"><span class="r-cat">생활</span><span>모집 10 / 146</span><span class="dim">마감 —</span><span class="r-ann">발표 12.07</span><span class="r-tag">리뷰 12.07~12.20</span></div>
+    </div></div>
+  </details></div>
+      <p class="panel-note">대부분 <b>구매평 + 블로그</b>를 함께 써야 하고, 기간 내 미등록 시 상품가·이용료가 청구됩니다. 선정되면 알림이 오니 그때 진행 여부를 정하시면 됩니다.</p>
+    </div>
+
+    <p class="empty" id="empty" hidden>조건에 맞는 항목이 없습니다. 검색어나 필터를 바꿔 보세요.</p>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-card">
+      <strong>이 화면의 숫자는 어디서 왔나요</strong>
+      <ul><li>기준일 2026-11-30 · 값은 모두 연결된 기록 파일에서 확인한 사실만 담았습니다.</li><li>체험단 모집/신청 수는 신청 시점 화면 기준이라 지금과 다를 수 있습니다.</li><li>항공권 운임은 성인 1인 기준이며 예약 전 재조회가 필요합니다.</li></ul>
+    </div>
+    <p class="sign">아이폰 사파리에서 <b>공유 → 홈 화면에 추가</b>하면 앱처럼 전체 화면으로 열려요.<br>콜론(ㅋ)이 오정민 님을 위해 정리했습니다.</p>
+  </footer>
+</main>
+</div>
+<script>
+(function(){
+  var NEED = 13;
+  var state = { cat:'all', status:'all', q:'' };
+  var TRIAL_DELIVERY = 0;
+  var cards = [].slice.call(document.querySelectorAll('.card'));
+  var panel = document.getElementById('trialPanel');
+  var sites = [].slice.call(document.querySelectorAll('.site'));
+  var rows = [].slice.call(document.querySelectorAll('.row'));
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var tabs = [].slice.call(document.querySelectorAll('.tab'));
+  var chips = [].slice.call(document.querySelectorAll('.chip-s'));
+  var qEl = document.getElementById('q');
+
+  function matches(el){
+    var cat = el.dataset.cat, needs = el.dataset.needs === '1';
+    var okCat = state.q ? true : (state.cat === 'all' ||
+                (state.cat === 'check' ? needs : cat === state.cat));
+    var okSt = state.status === 'all' || el.dataset.status === state.status;
+    var okQ = !state.q || (el.dataset.text || '').indexOf(state.q) >= 0;
+    return okCat && okSt && okQ;
+  }
+
+  function apply(){
+    var shown = 0;
+    cards.forEach(function(el){
+      var on = matches(el);
+      el.hidden = !on;
+      if(on) shown++;
+    });
+
+    // 체험단 패널
+    var catOk = state.q ? true : (state.cat === 'all' || state.cat === 'delivery');
+    var rowShown = 0;
+    sites.forEach(function(site){
+      var local = 0;
+      [].slice.call(site.querySelectorAll('.row')).forEach(function(r){
+        var okSt = state.status === 'all' || state.status === 'wait';
+        var okQ = !state.q || (r.dataset.text || '').indexOf(state.q) >= 0;
+        var on = catOk && okSt && okQ;
+        r.hidden = !on;
+        if(on) local++;
+      });
+      site.hidden = local === 0;
+      rowShown += local;
+    });
+    if(panel) panel.hidden = rowShown === 0;
+    shown += rowShown;
+
+    if(countEl) countEl.textContent = shown + '건';
+    if(emptyEl) emptyEl.hidden = shown !== 0;
+
+    tabs.forEach(function(t){
+      var on = t.dataset.cat === state.cat;
+      t.classList.toggle('is-on', on);
+      if(on) t.setAttribute('aria-selected','true'); else t.removeAttribute('aria-selected');
+    });
+    chips.forEach(function(c){ c.classList.toggle('is-on', c.dataset.status === state.status); });
+
+    // 활성 탭이 보이도록 가로 스크롤만 조정
+    var act = null;
+    tabs.forEach(function(t){ if(t.dataset.cat === state.cat) act = t; });
+    if(act && act.parentNode){
+      var strip = act.parentNode;
+      if(strip.scrollWidth > strip.clientWidth + 4){
+        var l = act.offsetLeft - strip.clientWidth / 2 + act.offsetWidth / 2;
+        if(Math.abs(strip.scrollLeft - l) > 6){
+          try { strip.scrollTo({ left: l, behavior: 'smooth' }); } catch(e){ strip.scrollLeft = l; }
+        }
+      }
+    }
+  }
+
+  function goCat(cat, scroll){
+    state.cat = cat;
+    apply();
+    if(scroll !== false){
+      var list = document.getElementById('list');
+      if(list){
+        var top = list.getBoundingClientRect().top + window.pageYOffset - 74;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    }
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      goCat(t.dataset.cat);
+    });
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){ state.status = c.dataset.status; apply(); });
+  });
+  if(qEl){
+    qEl.addEventListener('input', function(){ state.q = qEl.value.trim().toLowerCase(); apply(); });
+  }
+
+  // 그림·범례·긴급카드 → 해당 카테고리로
+  [].slice.call(document.querySelectorAll('[data-jump]')).forEach(function(b){
+    b.addEventListener('click', function(){ goCat(b.dataset.jump); });
+  });
+  [].slice.call(document.querySelectorAll('.zone')).forEach(function(z){
+    var act = function(){ goCat(z.dataset.cat); };
+    z.addEventListener('click', act);
+    z.addEventListener('keydown', function(ev){
+      if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); act(); }
+    });
+  });
+
+  // 체험단 접기/펼치기
+  [].slice.call(document.querySelectorAll('[data-expand]')).forEach(function(b){
+    b.addEventListener('click', function(){
+      var open = b.dataset.expand === '1';
+      sites.forEach(function(s){ s.open = open; });
+    });
+  });
+
+  // 툴팁 (데스크톱 호버)
+  var tip = document.createElement('div');
+  tip.className = 'tip';
+  tip.style.cssText = 'position:fixed;z-index:80;pointer-events:none;opacity:0;transform:translate(-50%,-140%);'+
+    'background:#43362a;color:#fff8ec;font-size:11.5px;font-weight:650;padding:5px 9px;border-radius:8px;'+
+    'transition:opacity .15s;max-width:260px;text-align:center;line-height:1.4;box-shadow:0 6px 18px rgba(60,40,20,.24)';
+  document.body.appendChild(tip);
+  [].slice.call(document.querySelectorAll('.zone')).forEach(function(z){
+    z.addEventListener('mouseenter', function(ev){
+      if(!z.dataset.tip) return;
+      tip.textContent = z.dataset.tip;
+      tip.style.opacity = '1';
+    });
+    z.addEventListener('mousemove', function(ev){
+      tip.style.left = ev.clientX + 'px';
+      tip.style.top = ev.clientY + 'px';
+    });
+    z.addEventListener('mouseleave', function(){ tip.style.opacity = '0'; });
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
